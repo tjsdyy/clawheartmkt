@@ -1,0 +1,70 @@
+[
+  {
+    "key": "industry",
+    "label": "Industry",
+    "tags": [
+      { "value": "saas", "label": "SaaS" },
+      { "value": "ecommerce", "label": "Ecommerce" },
+      { "value": "finance", "label": "Finance" },
+      { "value": "education", "label": "Education" },
+      { "value": "healthcare", "label": "Healthcare" },
+      { "value": "gaming", "label": "Gaming" },
+      { "value": "ai", "label": "AI" }
+    ]
+  },
+  {
+    "key": "role",
+    "label": "Role",
+    "tags": [
+      { "value": "marketing", "label": "Marketing" },
+      { "value": "seo", "label": "SEO" },
+      { "value": "sales", "label": "Sales" },
+      { "value": "hr", "label": "HR" },
+      { "value": "admin", "label": "Admin" },
+      { "value": "developer", "label": "Developer" },
+      { "value": "data", "label": "Data" },
+      { "value": "support", "label": "Support" },
+      { "value": "product", "label": "Product" },
+      { "value": "design", "label": "Design" },
+      { "value": "finance_role", "label": "Finance" },
+      { "value": "legal", "label": "Legal" },
+      { "value": "ops", "label": "Ops" }
+    ]
+  },
+  {
+    "key": "capability",
+    "label": "Capability",
+    "tags": [
+      { "value": "automation", "label": "Automation" },
+      { "value": "analysis", "label": "Analysis" },
+      { "value": "generation", "label": "Generation" },
+      { "value": "execution", "label": "Execution" },
+      { "value": "integration", "label": "Integration" },
+      { "value": "scraping", "label": "Scraping" },
+      { "value": "workflow", "label": "Workflow" },
+      { "value": "monitoring", "label": "Monitoring" }
+    ]
+  },
+  {
+    "key": "use_case",
+    "label": "Use Case",
+    "tags": [
+      { "value": "ads", "label": "Ads" },
+      { "value": "content", "label": "Content" },
+      { "value": "customer_support", "label": "Customer Support" },
+      { "value": "recruiting", "label": "Recruiting" },
+      { "value": "reporting", "label": "Reporting" },
+      { "value": "growth", "label": "Growth" }
+    ]
+  },
+  {
+    "key": "tech_stack",
+    "label": "Tech Stack",
+    "tags": [
+      { "value": "openai", "label": "OpenAI" },
+      { "value": "browser", "label": "Browser" },
+      { "value": "python", "label": "Python" },
+      { "value": "api", "label": "API" }
+    ]
+  }
+]

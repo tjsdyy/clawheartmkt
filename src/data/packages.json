@@ -1,0 +1,129 @@
+[
+  {
+    "id": "seo-growth-suite",
+    "name": "SEO Growth Suite",
+    "description": "Complete SEO automation workflow",
+    "long_description": "Automate your entire SEO pipeline from keyword research to content optimization. This suite combines five powerful skills that analyze your site, discover high-value keywords, generate optimized content, fine-tune ad campaigns, and track conversions. Ideal for marketing teams looking to scale organic traffic without manual overhead.",
+    "tags": ["seo", "marketing", "automation", "growth"],
+    "skills": [
+      { "id": "seo-analyzer", "order": 1 },
+      { "id": "keyword-scraper", "order": 2 },
+      { "id": "content-generator", "order": 3 },
+      { "id": "ads-optimizer", "order": 4 },
+      { "id": "conversion-tracker", "order": 5 }
+    ],
+    "avg_score": 92,
+    "installs": 18400,
+    "author": "GrowthLab",
+    "created_at": "2025-08-12",
+    "workflow": ["seo-analyzer", "keyword-scraper", "content-generator", "ads-optimizer", "conversion-tracker"]
+  },
+  {
+    "id": "customer-support-pack",
+    "name": "AI Customer Support Pack",
+    "description": "Automate support with AI agents",
+    "long_description": "Transform your customer support workflow with intelligent automation. Incoming tickets are classified and routed by priority, a chatbot handles common queries instantly, sentiment analysis flags frustrated customers, and a workflow engine ensures complex issues reach a human agent promptly.",
+    "tags": ["customer_support", "automation", "analysis"],
+    "skills": [
+      { "id": "ticket-router", "order": 1 },
+      { "id": "chatbot-deployer", "order": 2 },
+      { "id": "sentiment-engine", "order": 3 },
+      { "id": "workflow-engine", "order": 4 }
+    ],
+    "avg_score": 89,
+    "installs": 14200,
+    "author": "SupportAI",
+    "created_at": "2025-09-03",
+    "workflow": ["ticket-router", "chatbot-deployer", "sentiment-engine", "workflow-engine"]
+  },
+  {
+    "id": "hiring-pipeline",
+    "name": "Smart Hiring Pipeline",
+    "description": "End-to-end recruiting automation",
+    "long_description": "Streamline your entire hiring process from resume screening to interview scheduling. The pipeline screens incoming resumes against role requirements, segments candidates into tiers, uses a smart scheduler for interview coordination, and generates detailed evaluation reports. Reduce time-to-hire by up to 60 percent.",
+    "tags": ["recruiting", "automation", "workflow"],
+    "skills": [
+      { "id": "resume-screener", "order": 1 },
+      { "id": "audience-segmenter", "order": 2 },
+      { "id": "smart-scheduler", "order": 3 },
+      { "id": "report-generator", "order": 4 }
+    ],
+    "avg_score": 87,
+    "installs": 9800,
+    "author": "TalentOps",
+    "created_at": "2025-10-18",
+    "workflow": ["resume-screener", "audience-segmenter", "smart-scheduler", "report-generator"]
+  },
+  {
+    "id": "data-insights-bundle",
+    "name": "Data Insights Bundle",
+    "description": "Comprehensive data analysis toolkit",
+    "long_description": "Turn raw data into actionable insights with minimal effort. This bundle scrapes and normalizes messy datasets, detects anomalies and trends, generates polished reports with key findings, and builds forecasting models for stakeholders. Perfect for data teams that need to move fast without sacrificing quality.",
+    "tags": ["reporting", "analysis", "automation"],
+    "skills": [
+      { "id": "data-scraper-pro", "order": 1 },
+      { "id": "anomaly-detector", "order": 2 },
+      { "id": "report-generator", "order": 3 },
+      { "id": "forecast-engine", "order": 4 }
+    ],
+    "avg_score": 91,
+    "installs": 12500,
+    "author": "DataForge",
+    "created_at": "2025-07-25",
+    "workflow": ["data-scraper-pro", "anomaly-detector", "report-generator", "forecast-engine"]
+  },
+  {
+    "id": "content-factory",
+    "name": "Content Factory",
+    "description": "AI-powered content production line",
+    "long_description": "Produce and distribute content at scale with a fully automated pipeline. The content generator crafts posts tailored to your brand voice, the social listener tracks engagement and trends, the email campaign builder distributes across channels, and the brand voice tuner ensures consistency. Ship more content with fewer resources.",
+    "tags": ["content", "generation", "marketing", "automation"],
+    "skills": [
+      { "id": "content-generator", "order": 1 },
+      { "id": "brand-voice-tuner", "order": 2 },
+      { "id": "social-listener", "order": 3 },
+      { "id": "email-campaign-builder", "order": 4 }
+    ],
+    "avg_score": 88,
+    "installs": 15600,
+    "author": "ContentLab",
+    "created_at": "2025-11-02",
+    "workflow": ["content-generator", "brand-voice-tuner", "social-listener", "email-campaign-builder"]
+  },
+  {
+    "id": "devops-toolkit",
+    "name": "DevOps Toolkit",
+    "description": "Developer productivity automation",
+    "long_description": "Supercharge your development workflow with AI-powered DevOps automation. The code reviewer catches issues before they reach production, the bug hunter proactively surfaces defects, the CI pipeline builder handles deployment automation, and the anomaly detector surfaces critical errors and performance bottlenecks. Ship faster with fewer incidents.",
+    "tags": ["automation", "monitoring", "execution"],
+    "skills": [
+      { "id": "code-reviewer", "order": 1 },
+      { "id": "bug-hunter", "order": 2 },
+      { "id": "ci-pipeline-builder", "order": 3 },
+      { "id": "anomaly-detector", "order": 4 }
+    ],
+    "avg_score": 93,
+    "installs": 19200,
+    "author": "DevFlow",
+    "created_at": "2025-06-14",
+    "workflow": ["code-reviewer", "bug-hunter", "ci-pipeline-builder", "anomaly-detector"]
+  },
+  {
+    "id": "sales-accelerator",
+    "name": "Sales Accelerator",
+    "description": "Boost sales with AI",
+    "long_description": "Accelerate your sales pipeline from lead qualification to deal closure. The lead scorer prioritizes prospects based on fit and intent signals, the email campaign builder crafts personalized outreach at scale, the API connector keeps your CRM records up to date automatically, and competitor intelligence provides real-time market visibility. Close more deals in less time.",
+    "tags": ["sales", "automation", "integration", "growth"],
+    "skills": [
+      { "id": "lead-scorer", "order": 1 },
+      { "id": "email-campaign-builder", "order": 2 },
+      { "id": "api-connector", "order": 3 },
+      { "id": "competitor-spy", "order": 4 }
+    ],
+    "avg_score": 90,
+    "installs": 11300,
+    "author": "RevOps AI",
+    "created_at": "2025-09-28",
+    "workflow": ["lead-scorer", "email-campaign-builder", "api-connector", "competitor-spy"]
+  }
+]

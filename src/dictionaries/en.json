@@ -1,0 +1,77 @@
+{
+  "nav": {
+    "skills": "Skills",
+    "packages": "Packages",
+    "search_placeholder": "Search skills..."
+  },
+  "home": {
+    "title": "Skills",
+    "subtitle": "Discover AI agent skills by category",
+    "no_skills": "No skills found for this dimension."
+  },
+  "list": {
+    "skills_suffix": "Skills",
+    "all_skills": "All Skills",
+    "skills_found": "{count} skill(s) found",
+    "no_match": "No skills match your filters.",
+    "clear_filters": "Clear all filters",
+    "sort": "Sort",
+    "view_all": "View all {count}",
+    "risk_level": "Risk Level"
+  },
+  "detail": {
+    "installs": "installs",
+    "success_rate": "success rate",
+    "by": "by",
+    "install": "Install",
+    "run_demo": "Run Demo",
+    "evaluate": "Evaluate",
+    "eval_scores": "Evaluation Scores",
+    "client_support": "Client Support",
+    "manifest": "Manifest",
+    "triggers": "Triggers",
+    "tools": "Tools",
+    "parameters": "Parameters",
+    "metadata": "Metadata",
+    "related": "Related Skills",
+    "similar": "Similar Skills",
+    "dependencies": "Dependencies"
+  },
+  "evaluate_page": {
+    "title": "Skill Evaluation",
+    "score_breakdown": "Score Breakdown",
+    "check_results": "Check Results",
+    "back": "Back to Skill",
+    "eval_checks": "Evaluation Checks",
+    "overall_score": "Overall Score"
+  },
+  "packages_page": {
+    "title": "Skill Packages",
+    "subtitle": "Ready-to-use skill combinations for common tasks",
+    "skills_count": "{count} skills",
+    "install_all": "Install All",
+    "workflow": "Workflow",
+    "included_skills": "Included Skills",
+    "view_details": "View Details"
+  },
+  "demo_modal": {
+    "title": "Demo: {name}",
+    "running": "Running {name}...",
+    "success": "Skill executed successfully",
+    "output": "Output: Demo completed. Results saved to ./output/",
+    "disclaimer": "This is a simulated demo output. In production, this would execute the skill in a sandboxed environment and show real-time results."
+  },
+  "copy": {
+    "copied": "Copied!"
+  },
+  "not_found": {
+    "title": "404",
+    "message": "Page not found",
+    "back": "Back to Skills"
+  },
+  "status": {
+    "pass": "PASS",
+    "warn": "WARN",
+    "fail": "FAIL"
+  }
+}

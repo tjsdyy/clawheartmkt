@@ -1,0 +1,2849 @@
+[
+  {
+    "id": "seo-analyzer",
+    "name": "SEO Analyzer",
+    "version": "2.1.0",
+    "description": "Performs comprehensive SEO audits on any webpage, identifying technical issues, content gaps, and ranking opportunities.",
+    "long_description": "SEO Analyzer crawls target URLs and evaluates them against 50+ ranking signals including meta tags, heading structure, page speed, mobile responsiveness, and backlink profiles. It generates prioritized action plans with estimated traffic impact for each recommendation.",
+    "author": "growthlab",
+    "repo_url": "https://github.com/growthlab/seo-analyzer",
+    "installs": 34200,
+    "success_rate": 0.94,
+    "created_at": "2024-02-15",
+    "updated_at": "2025-11-03",
+    "score_total": 91,
+    "score_detail": {
+      "safety": 95,
+      "executability": 90,
+      "completeness": 92,
+      "maintainability": 88,
+      "cost": 90
+    },
+    "taxonomy": {
+      "industry": ["saas", "ecommerce"],
+      "role": ["marketing", "seo"],
+      "capability": ["analysis", "scraping"],
+      "use_case": ["content", "reporting", "growth"],
+      "tech_stack": ["browser", "python"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["analyze SEO for", "run SEO audit on", "check SEO health"],
+      "tools": ["browser", "python"],
+      "parameters": {
+        "target_url": "The URL to analyze for SEO performance",
+        "depth": "Number of pages to crawl (default: 10)",
+        "competitor_urls": "Optional comma-separated competitor URLs to compare against"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true, "adapter": "seo-claw-adapter" }
+    ],
+    "related_skills": ["keyword-scraper", "content-generator", "backlink-monitor"],
+    "similar_skills": ["site-health-checker"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "All inputs are properly sanitized and validated" },
+      { "name": "output_format", "status": "pass", "message": "Outputs conform to the expected JSON schema" },
+      { "name": "error_handling", "status": "pass", "message": "Graceful error handling for unreachable URLs" },
+      { "name": "rate_limiting", "status": "pass", "message": "Respects robots.txt and implements request throttling" },
+      { "name": "data_privacy", "status": "pass", "message": "No user data is stored or transmitted externally" },
+      { "name": "timeout_handling", "status": "warn", "message": "Large sites may exceed default timeout of 120s" }
+    ]
+  },
+  {
+    "id": "ads-optimizer",
+    "name": "Ads Optimizer",
+    "version": "1.8.3",
+    "description": "Optimizes ad campaigns across Google Ads and Meta by analyzing performance data and suggesting bid, targeting, and creative adjustments.",
+    "long_description": "Ads Optimizer connects to your advertising platforms via API and performs multi-dimensional analysis of campaign performance. It identifies underperforming ad groups, suggests budget reallocation strategies, and generates A/B test hypotheses based on historical conversion data. Supports automated rule creation for hands-off optimization.",
+    "author": "adtech_wizard",
+    "repo_url": "https://github.com/adtech-wizard/ads-optimizer",
+    "installs": 28500,
+    "success_rate": 0.89,
+    "created_at": "2024-03-22",
+    "updated_at": "2025-10-18",
+    "score_total": 87,
+    "score_detail": {
+      "safety": 82,
+      "executability": 91,
+      "completeness": 89,
+      "maintainability": 85,
+      "cost": 78
+    },
+    "taxonomy": {
+      "industry": ["saas", "ecommerce"],
+      "role": ["marketing", "sales"],
+      "capability": ["analysis", "automation"],
+      "use_case": ["ads", "growth", "reporting"],
+      "tech_stack": ["api", "python"],
+      "risk_level": "medium"
+    },
+    "manifest": {
+      "trigger": ["optimize my ads", "analyze ad performance", "improve campaign ROI"],
+      "tools": ["api", "python"],
+      "parameters": {
+        "platform": "Advertising platform: google_ads | meta | both",
+        "campaign_id": "Campaign identifier to optimize",
+        "budget_limit": "Maximum daily budget cap in USD"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true, "adapter": "ads-claw-bridge" }
+    ],
+    "related_skills": ["content-generator", "audience-segmenter", "conversion-tracker"],
+    "similar_skills": ["bid-manager"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Campaign IDs and platform params validated" },
+      { "name": "api_auth", "status": "pass", "message": "OAuth2 tokens handled securely" },
+      { "name": "budget_safeguard", "status": "pass", "message": "Budget changes capped at 20% per execution" },
+      { "name": "rollback_capability", "status": "pass", "message": "All changes can be reverted within 24 hours" },
+      { "name": "data_privacy", "status": "warn", "message": "Campaign data cached locally for 48 hours" },
+      { "name": "cost_estimation", "status": "pass", "message": "Estimated API cost displayed before execution" }
+    ]
+  },
+  {
+    "id": "content-generator",
+    "name": "Content Generator",
+    "version": "3.0.1",
+    "description": "Generates high-quality blog posts, social media copy, and marketing content using AI with brand voice customization.",
+    "long_description": "Content Generator leverages large language models to produce SEO-optimized articles, social media posts, email newsletters, and ad copy. It learns your brand voice from sample content and maintains consistency across all outputs. Supports content calendars, bulk generation, and multi-language output.",
+    "author": "contentcraft",
+    "repo_url": "https://github.com/contentcraft/content-generator",
+    "installs": 47200,
+    "success_rate": 0.92,
+    "created_at": "2024-01-10",
+    "updated_at": "2025-12-01",
+    "score_total": 93,
+    "score_detail": {
+      "safety": 90,
+      "executability": 95,
+      "completeness": 96,
+      "maintainability": 92,
+      "cost": 82
+    },
+    "taxonomy": {
+      "industry": ["saas", "ecommerce", "education"],
+      "role": ["marketing", "seo", "design"],
+      "capability": ["generation"],
+      "use_case": ["content", "ads", "growth"],
+      "tech_stack": ["openai", "python"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["write content about", "generate a blog post", "create social media copy"],
+      "tools": ["openai", "python"],
+      "parameters": {
+        "topic": "The subject or theme for the content",
+        "content_type": "Type: blog_post | social_media | email | ad_copy",
+        "tone": "Desired tone: professional | casual | witty | formal"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true }
+    ],
+    "related_skills": ["seo-analyzer", "keyword-scraper", "brand-voice-tuner"],
+    "similar_skills": ["copywriting-assistant"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Topic and content type properly validated" },
+      { "name": "output_quality", "status": "pass", "message": "Content passes plagiarism and quality checks" },
+      { "name": "token_usage", "status": "pass", "message": "Token consumption within expected bounds" },
+      { "name": "content_safety", "status": "pass", "message": "Output filtered for harmful or biased content" },
+      { "name": "brand_consistency", "status": "pass", "message": "Voice alignment score above threshold" },
+      { "name": "cost_estimation", "status": "warn", "message": "Long-form content may exceed $0.50 per generation" }
+    ]
+  },
+  {
+    "id": "keyword-scraper",
+    "name": "Keyword Scraper",
+    "version": "1.5.2",
+    "description": "Scrapes keyword data from search engines and competitor sites to build comprehensive keyword research reports.",
+    "long_description": "Keyword Scraper automates the tedious process of keyword research by extracting search volume, difficulty scores, and SERP features from multiple sources. It identifies long-tail keyword opportunities, clusters keywords by intent, and exports structured datasets ready for content planning.",
+    "author": "seo_pirates",
+    "repo_url": "https://github.com/seo-pirates/keyword-scraper",
+    "installs": 19800,
+    "success_rate": 0.86,
+    "created_at": "2024-04-08",
+    "updated_at": "2025-09-14",
+    "score_total": 79,
+    "score_detail": {
+      "safety": 68,
+      "executability": 85,
+      "completeness": 82,
+      "maintainability": 80,
+      "cost": 88
+    },
+    "taxonomy": {
+      "industry": ["saas", "ecommerce"],
+      "role": ["marketing", "seo"],
+      "capability": ["scraping", "analysis"],
+      "use_case": ["content", "growth"],
+      "tech_stack": ["browser", "python"],
+      "risk_level": "medium"
+    },
+    "manifest": {
+      "trigger": ["find keywords for", "scrape keyword data", "research keywords about"],
+      "tools": ["browser", "python"],
+      "parameters": {
+        "seed_keywords": "Comma-separated list of seed keywords",
+        "region": "Target region code (e.g., us, uk, de)"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": false }
+    ],
+    "related_skills": ["seo-analyzer", "content-generator", "serp-tracker"],
+    "similar_skills": ["search-term-miner"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Seed keywords sanitized for injection attacks" },
+      { "name": "rate_limiting", "status": "warn", "message": "Aggressive scraping may trigger CAPTCHAs" },
+      { "name": "data_accuracy", "status": "pass", "message": "Volume estimates within 15% of API baselines" },
+      { "name": "robots_compliance", "status": "warn", "message": "Some sources may restrict automated access" },
+      { "name": "output_format", "status": "pass", "message": "CSV and JSON outputs validated" },
+      { "name": "error_handling", "status": "pass", "message": "Handles blocked requests with retry logic" }
+    ]
+  },
+  {
+    "id": "product-analyzer",
+    "name": "Product Analyzer",
+    "version": "2.0.4",
+    "description": "Analyzes ecommerce product listings for pricing strategy, competitive positioning, and conversion optimization opportunities.",
+    "long_description": "Product Analyzer evaluates product pages across major ecommerce platforms, comparing pricing, descriptions, images, and reviews against competitors. It generates actionable insights for improving conversion rates, identifies pricing sweet spots, and flags listing quality issues that hurt discoverability.",
+    "author": "ecom_intel",
+    "repo_url": "https://github.com/ecom-intel/product-analyzer",
+    "installs": 15600,
+    "success_rate": 0.91,
+    "created_at": "2024-05-12",
+    "updated_at": "2025-08-20",
+    "score_total": 85,
+    "score_detail": {
+      "safety": 92,
+      "executability": 84,
+      "completeness": 86,
+      "maintainability": 82,
+      "cost": 85
+    },
+    "taxonomy": {
+      "industry": ["ecommerce"],
+      "role": ["product", "marketing", "sales"],
+      "capability": ["analysis", "scraping"],
+      "use_case": ["reporting", "growth"],
+      "tech_stack": ["browser", "python", "openai"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["analyze this product", "compare product listings", "audit product page"],
+      "tools": ["browser", "python", "openai"],
+      "parameters": {
+        "product_url": "URL of the product listing to analyze",
+        "competitor_urls": "Optional competitor product URLs for comparison"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true, "adapter": "ecom-claw-adapter" }
+    ],
+    "related_skills": ["review-scraper", "price-monitor", "listing-optimizer"],
+    "similar_skills": ["competitor-spy"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "URLs validated and sanitized" },
+      { "name": "output_format", "status": "pass", "message": "Structured analysis report generated correctly" },
+      { "name": "scraping_resilience", "status": "pass", "message": "Handles dynamic product pages reliably" },
+      { "name": "data_freshness", "status": "pass", "message": "Pricing data reflects real-time values" },
+      { "name": "rate_limiting", "status": "pass", "message": "Respects platform rate limits" },
+      { "name": "error_handling", "status": "pass", "message": "Graceful fallback for unavailable listings" },
+      { "name": "cost_estimation", "status": "pass", "message": "OpenAI usage within budget per analysis" }
+    ]
+  },
+  {
+    "id": "review-scraper",
+    "name": "Review Scraper",
+    "version": "1.3.7",
+    "description": "Collects and aggregates product reviews from multiple ecommerce platforms, extracting sentiment and key themes.",
+    "long_description": "Review Scraper systematically collects customer reviews from Amazon, Shopify stores, and other platforms, then applies NLP to extract sentiment scores, recurring complaints, and praised features. It produces structured datasets ideal for product improvement decisions and competitive analysis.",
+    "author": "data_harvesters",
+    "repo_url": "https://github.com/data-harvesters/review-scraper",
+    "installs": 12300,
+    "success_rate": 0.83,
+    "created_at": "2024-06-01",
+    "updated_at": "2025-07-22",
+    "score_total": 76,
+    "score_detail": {
+      "safety": 65,
+      "executability": 80,
+      "completeness": 78,
+      "maintainability": 76,
+      "cost": 90
+    },
+    "taxonomy": {
+      "industry": ["ecommerce"],
+      "role": ["product", "data", "marketing"],
+      "capability": ["scraping", "analysis"],
+      "use_case": ["reporting", "customer_support"],
+      "tech_stack": ["browser", "python"],
+      "risk_level": "medium"
+    },
+    "manifest": {
+      "trigger": ["scrape reviews for", "collect product reviews", "analyze customer feedback"],
+      "tools": ["browser", "python"],
+      "parameters": {
+        "product_url": "Product page URL to scrape reviews from",
+        "max_reviews": "Maximum number of reviews to collect (default: 200)",
+        "min_rating": "Minimum star rating filter (1-5)"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": false }
+    ],
+    "related_skills": ["product-analyzer", "sentiment-engine", "competitor-spy"],
+    "similar_skills": ["feedback-aggregator"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "URLs and parameters validated" },
+      { "name": "robots_compliance", "status": "warn", "message": "Some platforms restrict review scraping in ToS" },
+      { "name": "rate_limiting", "status": "pass", "message": "Implements delays between requests" },
+      { "name": "data_accuracy", "status": "pass", "message": "Review text and ratings extracted correctly" },
+      { "name": "error_handling", "status": "pass", "message": "Handles pagination and lazy-loaded content" },
+      { "name": "data_privacy", "status": "warn", "message": "Reviewer names are collected but can be anonymized" }
+    ]
+  },
+  {
+    "id": "prompt-optimizer",
+    "name": "Prompt Optimizer",
+    "version": "1.4.0",
+    "description": "Automatically refines and optimizes AI prompts for better output quality, consistency, and cost efficiency.",
+    "long_description": "Prompt Optimizer takes your existing prompts and applies systematic optimization techniques including chain-of-thought structuring, few-shot example selection, and token reduction. It benchmarks variations against your evaluation criteria and recommends the highest-performing prompt version with detailed metrics.",
+    "author": "promptlabs",
+    "repo_url": "https://github.com/promptlabs/prompt-optimizer",
+    "installs": 22100,
+    "success_rate": 0.90,
+    "created_at": "2024-03-05",
+    "updated_at": "2025-11-15",
+    "score_total": 88,
+    "score_detail": {
+      "safety": 96,
+      "executability": 88,
+      "completeness": 85,
+      "maintainability": 90,
+      "cost": 75
+    },
+    "taxonomy": {
+      "industry": ["ai", "saas"],
+      "role": ["developer", "data"],
+      "capability": ["generation", "analysis"],
+      "use_case": ["content"],
+      "tech_stack": ["openai", "python"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["optimize this prompt", "improve my prompt", "tune prompt performance"],
+      "tools": ["openai", "python"],
+      "parameters": {
+        "prompt_text": "The prompt to optimize",
+        "eval_criteria": "Evaluation criteria: accuracy | creativity | conciseness",
+        "model": "Target model: gpt-4 | gpt-3.5-turbo | claude"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true }
+    ],
+    "related_skills": ["agent-builder", "content-generator", "eval-harness"],
+    "similar_skills": ["prompt-engineer"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Prompt text validated for length and format" },
+      { "name": "output_quality", "status": "pass", "message": "Optimized prompts show measurable improvement" },
+      { "name": "cost_estimation", "status": "warn", "message": "Benchmarking may consume significant tokens" },
+      { "name": "safety_filter", "status": "pass", "message": "Rejects prompts designed to bypass safety" },
+      { "name": "reproducibility", "status": "pass", "message": "Results are reproducible with same seed" },
+      { "name": "token_tracking", "status": "pass", "message": "Token usage logged for cost analysis" }
+    ]
+  },
+  {
+    "id": "agent-builder",
+    "name": "Agent Builder",
+    "version": "2.3.0",
+    "description": "Visual and code-based toolkit for designing, testing, and deploying custom AI agents with tool integrations.",
+    "long_description": "Agent Builder provides a framework for constructing multi-step AI agents that can use tools, maintain memory, and handle complex workflows. It supports agent definition via YAML or code, includes a testing sandbox, and offers deployment to multiple runtime environments. Built-in telemetry tracks agent performance in production.",
+    "author": "agentforge",
+    "repo_url": "https://github.com/agentforge/agent-builder",
+    "installs": 38900,
+    "success_rate": 0.87,
+    "created_at": "2024-01-28",
+    "updated_at": "2025-12-10",
+    "score_total": 90,
+    "score_detail": {
+      "safety": 88,
+      "executability": 92,
+      "completeness": 94,
+      "maintainability": 91,
+      "cost": 80
+    },
+    "taxonomy": {
+      "industry": ["ai", "saas"],
+      "role": ["developer"],
+      "capability": ["automation", "workflow", "execution"],
+      "use_case": ["growth"],
+      "tech_stack": ["openai", "python", "api"],
+      "risk_level": "medium"
+    },
+    "manifest": {
+      "trigger": ["build an agent for", "create a new agent", "design agent workflow"],
+      "tools": ["openai", "python", "api"],
+      "parameters": {
+        "agent_name": "Name for the new agent",
+        "goal": "Description of what the agent should accomplish",
+        "tools_list": "Comma-separated tools the agent can use"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true, "adapter": "agent-claw-runtime" }
+    ],
+    "related_skills": ["prompt-optimizer", "eval-harness", "workflow-engine"],
+    "similar_skills": ["agent-factory"],
+    "dependencies": ["prompt-optimizer"],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Agent configuration schema validated" },
+      { "name": "sandbox_isolation", "status": "pass", "message": "Agent runs in isolated sandbox environment" },
+      { "name": "tool_permissions", "status": "pass", "message": "Tool access controlled by permission manifest" },
+      { "name": "memory_management", "status": "pass", "message": "Agent memory bounded and garbage collected" },
+      { "name": "error_recovery", "status": "pass", "message": "Agents recover gracefully from tool failures" },
+      { "name": "cost_control", "status": "warn", "message": "Complex agents may have unpredictable costs" },
+      { "name": "deployment_check", "status": "pass", "message": "Deployment artifacts validated before push" }
+    ]
+  },
+  {
+    "id": "code-reviewer",
+    "name": "Code Reviewer",
+    "version": "1.9.2",
+    "description": "Performs automated code reviews using AI, identifying bugs, security vulnerabilities, and style violations.",
+    "long_description": "Code Reviewer analyzes pull requests and code changes using a combination of static analysis and LLM-powered review. It detects common vulnerability patterns, suggests performance improvements, and enforces coding standards. Integrates with GitHub and GitLab for inline review comments.",
+    "author": "devtools_inc",
+    "repo_url": "https://github.com/devtools-inc/code-reviewer",
+    "installs": 41500,
+    "success_rate": 0.93,
+    "created_at": "2024-02-01",
+    "updated_at": "2025-11-28",
+    "score_total": 92,
+    "score_detail": {
+      "safety": 94,
+      "executability": 93,
+      "completeness": 91,
+      "maintainability": 93,
+      "cost": 85
+    },
+    "taxonomy": {
+      "industry": ["saas", "ai"],
+      "role": ["developer"],
+      "capability": ["analysis"],
+      "use_case": ["reporting"],
+      "tech_stack": ["openai", "python", "api"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["review this code", "check my pull request", "analyze code quality"],
+      "tools": ["openai", "python", "api"],
+      "parameters": {
+        "repo_url": "GitHub or GitLab repository URL",
+        "pr_number": "Pull request number to review",
+        "severity_threshold": "Minimum severity to report: info | warning | error"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true }
+    ],
+    "related_skills": ["bug-hunter", "security-scanner", "test-generator"],
+    "similar_skills": ["pr-assistant"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Repository URLs and PR numbers validated" },
+      { "name": "output_quality", "status": "pass", "message": "Review comments are actionable and specific" },
+      { "name": "false_positive_rate", "status": "pass", "message": "False positive rate below 8%" },
+      { "name": "security_scanning", "status": "pass", "message": "OWASP Top 10 patterns detected reliably" },
+      { "name": "language_support", "status": "pass", "message": "Supports 12 programming languages" },
+      { "name": "api_integration", "status": "pass", "message": "GitHub and GitLab APIs integrated correctly" }
+    ]
+  },
+  {
+    "id": "bug-hunter",
+    "name": "Bug Hunter",
+    "version": "1.6.1",
+    "description": "Automatically discovers bugs in codebases using fuzzing, static analysis, and AI-powered pattern detection.",
+    "long_description": "Bug Hunter combines traditional static analysis with AI-driven bug detection to find issues that conventional tools miss. It identifies null pointer dereferences, race conditions, memory leaks, and logic errors across multiple languages. Generates proof-of-concept test cases for each discovered bug.",
+    "author": "securityhound",
+    "repo_url": "https://github.com/securityhound/bug-hunter",
+    "installs": 18700,
+    "success_rate": 0.85,
+    "created_at": "2024-04-15",
+    "updated_at": "2025-10-05",
+    "score_total": 83,
+    "score_detail": {
+      "safety": 90,
+      "executability": 82,
+      "completeness": 80,
+      "maintainability": 84,
+      "cost": 78
+    },
+    "taxonomy": {
+      "industry": ["saas", "ai"],
+      "role": ["developer"],
+      "capability": ["analysis", "execution"],
+      "use_case": ["reporting"],
+      "tech_stack": ["python", "openai"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["find bugs in", "hunt for bugs", "scan code for issues"],
+      "tools": ["python", "openai"],
+      "parameters": {
+        "repo_path": "Path to the repository or codebase to scan",
+        "language": "Primary language: python | javascript | java | go"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": false },
+      { "client": "claw123", "compatible": true }
+    ],
+    "related_skills": ["code-reviewer", "security-scanner", "test-generator"],
+    "similar_skills": ["defect-detector"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Repository paths sanitized and validated" },
+      { "name": "sandbox_execution", "status": "pass", "message": "Fuzzing runs in isolated sandbox" },
+      { "name": "false_positive_rate", "status": "warn", "message": "False positive rate around 12% for complex patterns" },
+      { "name": "language_coverage", "status": "pass", "message": "Core languages fully supported" },
+      { "name": "resource_limits", "status": "pass", "message": "CPU and memory usage bounded" },
+      { "name": "output_format", "status": "pass", "message": "Bug reports follow standard SARIF format" }
+    ]
+  },
+  {
+    "id": "email-campaign-builder",
+    "name": "Email Campaign Builder",
+    "version": "1.7.0",
+    "description": "Designs and tests email campaigns with AI-generated subject lines, body copy, and send-time optimization.",
+    "long_description": "Email Campaign Builder creates complete email sequences from a brief, generating compelling subject lines, personalized body content, and optimal send schedules. It A/B tests subject line variants and predicts open rates based on historical data. Supports integration with major email platforms like Mailchimp and SendGrid.",
+    "author": "mailcraft",
+    "repo_url": "https://github.com/mailcraft/email-campaign-builder",
+    "installs": 21400,
+    "success_rate": 0.88,
+    "created_at": "2024-03-18",
+    "updated_at": "2025-09-30",
+    "score_total": 84,
+    "score_detail": {
+      "safety": 88,
+      "executability": 86,
+      "completeness": 83,
+      "maintainability": 80,
+      "cost": 82
+    },
+    "taxonomy": {
+      "industry": ["saas", "ecommerce"],
+      "role": ["marketing"],
+      "capability": ["generation", "automation"],
+      "use_case": ["content", "ads", "growth"],
+      "tech_stack": ["openai", "api"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["create email campaign", "build email sequence", "generate email copy"],
+      "tools": ["openai", "api"],
+      "parameters": {
+        "campaign_goal": "Primary goal: nurture | convert | retain | announce",
+        "audience_segment": "Target audience description",
+        "num_emails": "Number of emails in sequence (1-10)"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true }
+    ],
+    "related_skills": ["content-generator", "audience-segmenter", "ads-optimizer"],
+    "similar_skills": ["drip-sequence-maker"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Campaign parameters validated" },
+      { "name": "spam_check", "status": "pass", "message": "Generated emails pass SpamAssassin checks" },
+      { "name": "personalization", "status": "pass", "message": "Merge tags correctly placed and tested" },
+      { "name": "accessibility", "status": "pass", "message": "HTML emails meet WCAG guidelines" },
+      { "name": "unsubscribe_compliance", "status": "pass", "message": "CAN-SPAM compliant unsubscribe links included" },
+      { "name": "rendering_test", "status": "warn", "message": "Outlook rendering may differ from preview" }
+    ]
+  },
+  {
+    "id": "security-scanner",
+    "name": "Security Scanner",
+    "version": "2.2.1",
+    "description": "Scans web applications and APIs for security vulnerabilities including OWASP Top 10 issues.",
+    "long_description": "Security Scanner performs automated penetration testing on web applications and REST APIs. It checks for SQL injection, XSS, CSRF, authentication bypass, and misconfigured headers. Produces compliance-ready reports with remediation guidance and severity ratings aligned to CVSS scoring.",
+    "author": "cyberguard",
+    "repo_url": "https://github.com/cyberguard/security-scanner",
+    "installs": 26800,
+    "success_rate": 0.88,
+    "created_at": "2024-02-20",
+    "updated_at": "2025-11-12",
+    "score_total": 86,
+    "score_detail": {
+      "safety": 72,
+      "executability": 90,
+      "completeness": 88,
+      "maintainability": 86,
+      "cost": 92
+    },
+    "taxonomy": {
+      "industry": ["saas", "finance"],
+      "role": ["developer", "ops"],
+      "capability": ["analysis", "execution"],
+      "use_case": ["reporting"],
+      "tech_stack": ["python", "browser", "api"],
+      "risk_level": "high"
+    },
+    "manifest": {
+      "trigger": ["scan for vulnerabilities", "run security audit", "pen test this app"],
+      "tools": ["python", "browser", "api"],
+      "parameters": {
+        "target_url": "URL of the application to scan",
+        "scan_type": "Scan depth: quick | standard | deep",
+        "auth_config": "Optional authentication configuration JSON"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": false },
+      { "client": "claw123", "compatible": true, "adapter": "sec-claw-sandbox" }
+    ],
+    "related_skills": ["code-reviewer", "bug-hunter", "compliance-checker"],
+    "similar_skills": ["vuln-finder"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "scope_validation", "status": "pass", "message": "Only scans explicitly authorized targets" },
+      { "name": "non_destructive", "status": "pass", "message": "No write operations on target systems" },
+      { "name": "false_positive_rate", "status": "pass", "message": "False positive rate below 5%" },
+      { "name": "reporting_format", "status": "pass", "message": "Reports comply with SARIF and HTML formats" },
+      { "name": "authorization_check", "status": "pass", "message": "Requires explicit authorization before scanning" },
+      { "name": "rate_limiting", "status": "pass", "message": "Scan intensity configurable to avoid DoS" },
+      { "name": "data_handling", "status": "warn", "message": "Vulnerability details stored locally until purged" }
+    ]
+  },
+  {
+    "id": "data-pipeline-builder",
+    "name": "Data Pipeline Builder",
+    "version": "1.2.3",
+    "description": "Creates automated data pipelines that extract, transform, and load data between various sources and destinations.",
+    "long_description": "Data Pipeline Builder lets you define ETL workflows using natural language or YAML configuration. It supports connections to databases, APIs, spreadsheets, and cloud storage. Includes data validation, deduplication, and scheduling with robust error handling and retry logic for production reliability.",
+    "author": "dataflow_labs",
+    "repo_url": "https://github.com/dataflow-labs/data-pipeline-builder",
+    "installs": 16200,
+    "success_rate": 0.86,
+    "created_at": "2024-05-20",
+    "updated_at": "2025-10-08",
+    "score_total": 82,
+    "score_detail": {
+      "safety": 85,
+      "executability": 83,
+      "completeness": 80,
+      "maintainability": 82,
+      "cost": 80
+    },
+    "taxonomy": {
+      "industry": ["saas", "finance"],
+      "role": ["data", "developer", "ops"],
+      "capability": ["automation", "integration", "workflow"],
+      "use_case": ["reporting"],
+      "tech_stack": ["python", "api"],
+      "risk_level": "medium"
+    },
+    "manifest": {
+      "trigger": ["build data pipeline", "create ETL workflow", "connect data sources"],
+      "tools": ["python", "api"],
+      "parameters": {
+        "source": "Data source type: database | api | csv | spreadsheet",
+        "destination": "Data destination type: database | warehouse | api",
+        "schedule": "Cron expression for scheduling (optional)"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true, "adapter": "pipeline-claw-connector" }
+    ],
+    "related_skills": ["report-generator", "api-connector", "workflow-engine"],
+    "similar_skills": ["etl-wizard"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Source and destination configs validated" },
+      { "name": "data_integrity", "status": "pass", "message": "Checksums verify data consistency" },
+      { "name": "error_recovery", "status": "pass", "message": "Failed steps retry with exponential backoff" },
+      { "name": "credential_handling", "status": "pass", "message": "Credentials stored in secure vault" },
+      { "name": "schema_validation", "status": "warn", "message": "Schema drift detection is basic" },
+      { "name": "monitoring", "status": "pass", "message": "Pipeline metrics exposed for monitoring" }
+    ]
+  },
+  {
+    "id": "audience-segmenter",
+    "name": "Audience Segmenter",
+    "version": "1.1.5",
+    "description": "Segments customer audiences using behavioral data, demographics, and purchase history for targeted campaigns.",
+    "long_description": "Audience Segmenter applies clustering algorithms and rule-based logic to divide your customer base into actionable segments. It identifies high-value cohorts, churn risks, and look-alike audiences using CRM and analytics data. Outputs segment definitions compatible with major ad and email platforms.",
+    "author": "targetiq",
+    "repo_url": "https://github.com/targetiq/audience-segmenter",
+    "installs": 9800,
+    "success_rate": 0.87,
+    "created_at": "2024-07-14",
+    "updated_at": "2025-08-05",
+    "score_total": 80,
+    "score_detail": {
+      "safety": 86,
+      "executability": 78,
+      "completeness": 80,
+      "maintainability": 76,
+      "cost": 82
+    },
+    "taxonomy": {
+      "industry": ["ecommerce", "saas"],
+      "role": ["marketing", "data", "sales"],
+      "capability": ["analysis", "automation"],
+      "use_case": ["ads", "growth"],
+      "tech_stack": ["python", "api"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["segment my audience", "create customer segments", "find high-value users"],
+      "tools": ["python", "api"],
+      "parameters": {
+        "data_source": "Customer data source: csv | crm_api | database",
+        "num_segments": "Number of segments to create (2-10)"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": false }
+    ],
+    "related_skills": ["ads-optimizer", "email-campaign-builder", "conversion-tracker"],
+    "similar_skills": ["customer-profiler"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Data formats and schemas validated" },
+      { "name": "data_privacy", "status": "pass", "message": "PII handling follows GDPR guidelines" },
+      { "name": "segment_quality", "status": "pass", "message": "Segments show statistically significant differences" },
+      { "name": "output_format", "status": "pass", "message": "Exports compatible with target platforms" },
+      { "name": "scalability", "status": "warn", "message": "Datasets over 1M rows may require batching" }
+    ]
+  },
+  {
+    "id": "chatbot-deployer",
+    "name": "Chatbot Deployer",
+    "version": "2.0.0",
+    "description": "Builds and deploys customer-facing chatbots with customizable personalities, knowledge bases, and escalation rules.",
+    "long_description": "Chatbot Deployer creates production-ready conversational AI bots from your documentation and FAQ content. It handles multi-turn conversations, understands context, and can escalate to human agents based on configurable rules. Supports deployment to web widgets, Slack, Discord, and WhatsApp.",
+    "author": "botsmith",
+    "repo_url": "https://github.com/botsmith/chatbot-deployer",
+    "installs": 31200,
+    "success_rate": 0.91,
+    "created_at": "2024-02-10",
+    "updated_at": "2025-11-20",
+    "score_total": 89,
+    "score_detail": {
+      "safety": 91,
+      "executability": 90,
+      "completeness": 88,
+      "maintainability": 87,
+      "cost": 78
+    },
+    "taxonomy": {
+      "industry": ["saas", "ecommerce", "healthcare"],
+      "role": ["support", "product"],
+      "capability": ["automation", "integration", "execution"],
+      "use_case": ["customer_support"],
+      "tech_stack": ["openai", "api", "python"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["deploy a chatbot", "create support bot", "build FAQ bot"],
+      "tools": ["openai", "api", "python"],
+      "parameters": {
+        "knowledge_source": "URL or file path to knowledge base content",
+        "platform": "Deployment target: web_widget | slack | discord | whatsapp",
+        "escalation_rules": "JSON defining when to escalate to human agents"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true, "adapter": "bot-claw-widget" }
+    ],
+    "related_skills": ["ticket-router", "sentiment-engine", "knowledge-base-builder"],
+    "similar_skills": ["conversational-ai-studio"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Knowledge base content validated" },
+      { "name": "response_safety", "status": "pass", "message": "Outputs filtered for harmful content" },
+      { "name": "hallucination_check", "status": "pass", "message": "Responses grounded in knowledge base" },
+      { "name": "escalation_logic", "status": "pass", "message": "Escalation triggers fire correctly" },
+      { "name": "load_testing", "status": "pass", "message": "Handles 100 concurrent conversations" },
+      { "name": "accessibility", "status": "pass", "message": "Widget meets WCAG 2.1 AA standards" },
+      { "name": "data_retention", "status": "warn", "message": "Conversation logs retained for 30 days by default" }
+    ]
+  },
+  {
+    "id": "report-generator",
+    "name": "Report Generator",
+    "version": "1.3.0",
+    "description": "Automatically generates business reports from raw data with visualizations, summaries, and actionable insights.",
+    "long_description": "Report Generator transforms spreadsheets, database queries, and API data into polished business reports. It creates charts, tables, and executive summaries using AI-driven narrative generation. Supports PDF, HTML, and Notion export formats with customizable templates and branding.",
+    "author": "reportai",
+    "repo_url": "https://github.com/reportai/report-generator",
+    "installs": 14500,
+    "success_rate": 0.89,
+    "created_at": "2024-06-22",
+    "updated_at": "2025-09-18",
+    "score_total": 81,
+    "score_detail": {
+      "safety": 93,
+      "executability": 80,
+      "completeness": 79,
+      "maintainability": 77,
+      "cost": 83
+    },
+    "taxonomy": {
+      "industry": ["finance", "saas"],
+      "role": ["data", "finance_role", "admin"],
+      "capability": ["generation", "analysis"],
+      "use_case": ["reporting"],
+      "tech_stack": ["python", "openai"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["generate a report from", "create business report", "summarize this data"],
+      "tools": ["python", "openai"],
+      "parameters": {
+        "data_source": "Path or URL to data: csv | xlsx | database_url",
+        "report_type": "Report format: executive_summary | detailed | dashboard",
+        "output_format": "Output: pdf | html | notion"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true }
+    ],
+    "related_skills": ["data-pipeline-builder", "dashboard-creator", "forecast-engine"],
+    "similar_skills": ["insight-reporter"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Data source formats validated" },
+      { "name": "chart_accuracy", "status": "pass", "message": "Visualizations accurately represent data" },
+      { "name": "narrative_quality", "status": "pass", "message": "AI summaries are factually grounded" },
+      { "name": "template_rendering", "status": "pass", "message": "Templates render correctly in all formats" },
+      { "name": "data_privacy", "status": "pass", "message": "Sensitive fields can be redacted" },
+      { "name": "large_dataset_handling", "status": "warn", "message": "Reports with 100k+ rows may be slow" }
+    ]
+  },
+  {
+    "id": "ticket-router",
+    "name": "Ticket Router",
+    "version": "1.0.8",
+    "description": "Intelligently routes support tickets to the right team or agent based on content analysis and priority detection.",
+    "long_description": "Ticket Router uses NLP to classify incoming support tickets by topic, urgency, and sentiment. It assigns tickets to the most appropriate team or individual based on skill matching and current workload. Integrates with Zendesk, Freshdesk, and Jira Service Desk for seamless workflow automation.",
+    "author": "supportflow",
+    "repo_url": "https://github.com/supportflow/ticket-router",
+    "installs": 8900,
+    "success_rate": 0.90,
+    "created_at": "2024-08-03",
+    "updated_at": "2025-07-15",
+    "score_total": 78,
+    "score_detail": {
+      "safety": 90,
+      "executability": 76,
+      "completeness": 74,
+      "maintainability": 78,
+      "cost": 88
+    },
+    "taxonomy": {
+      "industry": ["saas"],
+      "role": ["support", "ops"],
+      "capability": ["automation", "analysis"],
+      "use_case": ["customer_support"],
+      "tech_stack": ["openai", "api"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["route this ticket", "classify support tickets", "auto-assign tickets"],
+      "tools": ["openai", "api"],
+      "parameters": {
+        "ticket_source": "Ticketing platform: zendesk | freshdesk | jira",
+        "routing_rules": "JSON defining team assignments and escalation paths"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true }
+    ],
+    "related_skills": ["chatbot-deployer", "sentiment-engine", "sla-monitor"],
+    "similar_skills": ["auto-dispatcher"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "classification_accuracy", "status": "pass", "message": "Topic classification accuracy above 88%" },
+      { "name": "priority_detection", "status": "pass", "message": "Urgent tickets correctly flagged 95% of time" },
+      { "name": "integration_health", "status": "pass", "message": "API connections to ticketing platforms stable" },
+      { "name": "routing_fairness", "status": "pass", "message": "Workload balanced across agents" },
+      { "name": "error_handling", "status": "pass", "message": "Unclassifiable tickets sent to default queue" }
+    ]
+  },
+  {
+    "id": "resume-screener",
+    "name": "Resume Screener",
+    "version": "1.4.2",
+    "description": "Screens job applications by parsing resumes and scoring candidates against role requirements.",
+    "long_description": "Resume Screener extracts structured data from PDF and DOCX resumes, then scores candidates based on configurable criteria including skills match, experience level, and education. It generates shortlists with explanations for each decision, helping recruiters focus on the most qualified applicants while reducing unconscious bias.",
+    "author": "hiresmart",
+    "repo_url": "https://github.com/hiresmart/resume-screener",
+    "installs": 11200,
+    "success_rate": 0.84,
+    "created_at": "2024-04-28",
+    "updated_at": "2025-10-22",
+    "score_total": 77,
+    "score_detail": {
+      "safety": 72,
+      "executability": 80,
+      "completeness": 76,
+      "maintainability": 78,
+      "cost": 85
+    },
+    "taxonomy": {
+      "industry": ["saas"],
+      "role": ["hr"],
+      "capability": ["analysis", "automation"],
+      "use_case": ["recruiting"],
+      "tech_stack": ["openai", "python"],
+      "risk_level": "medium"
+    },
+    "manifest": {
+      "trigger": ["screen these resumes", "score job applicants", "rank candidates for"],
+      "tools": ["openai", "python"],
+      "parameters": {
+        "job_description": "The job description to match against",
+        "resume_folder": "Path to folder containing resume files",
+        "top_n": "Number of top candidates to shortlist (default: 10)"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": false }
+    ],
+    "related_skills": ["interview-scheduler", "candidate-outreach", "job-description-writer"],
+    "similar_skills": ["talent-matcher"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Resume file formats validated" },
+      { "name": "bias_detection", "status": "warn", "message": "Demographic proxy features monitored but not fully eliminated" },
+      { "name": "parsing_accuracy", "status": "pass", "message": "Resume fields extracted with 92% accuracy" },
+      { "name": "scoring_transparency", "status": "pass", "message": "Score breakdowns provided for each criterion" },
+      { "name": "data_privacy", "status": "pass", "message": "PII encrypted at rest and in transit" },
+      { "name": "compliance_check", "status": "warn", "message": "EEOC compliance requires human oversight of decisions" }
+    ]
+  },
+  {
+    "id": "sentiment-engine",
+    "name": "Sentiment Engine",
+    "version": "2.1.3",
+    "description": "Analyzes text for sentiment, emotion, and intent across customer communications, reviews, and social media.",
+    "long_description": "Sentiment Engine processes text from multiple sources including support tickets, social media posts, and product reviews to extract fine-grained sentiment, emotional tone, and customer intent. It tracks sentiment trends over time and alerts on significant shifts. Supports 15 languages with culture-aware analysis.",
+    "author": "nlp_works",
+    "repo_url": "https://github.com/nlp-works/sentiment-engine",
+    "installs": 19500,
+    "success_rate": 0.91,
+    "created_at": "2024-03-10",
+    "updated_at": "2025-09-25",
+    "score_total": 86,
+    "score_detail": {
+      "safety": 94,
+      "executability": 88,
+      "completeness": 84,
+      "maintainability": 86,
+      "cost": 80
+    },
+    "taxonomy": {
+      "industry": ["saas", "ecommerce"],
+      "role": ["data", "support", "marketing"],
+      "capability": ["analysis"],
+      "use_case": ["customer_support", "reporting"],
+      "tech_stack": ["openai", "python"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["analyze sentiment of", "detect customer emotion", "track sentiment trends"],
+      "tools": ["openai", "python"],
+      "parameters": {
+        "text_source": "Input source: text | csv_file | api_endpoint",
+        "granularity": "Analysis level: document | sentence | aspect"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true }
+    ],
+    "related_skills": ["review-scraper", "ticket-router", "social-listener"],
+    "similar_skills": ["opinion-miner"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "accuracy", "status": "pass", "message": "Sentiment accuracy above 89% on benchmark datasets" },
+      { "name": "language_support", "status": "pass", "message": "15 languages supported with adequate quality" },
+      { "name": "latency", "status": "pass", "message": "Average response time under 500ms per document" },
+      { "name": "cultural_sensitivity", "status": "pass", "message": "Culture-specific idioms handled correctly" },
+      { "name": "edge_cases", "status": "warn", "message": "Sarcasm detection accuracy is lower at 72%" }
+    ]
+  },
+  {
+    "id": "price-monitor",
+    "name": "Price Monitor",
+    "version": "1.2.1",
+    "description": "Tracks competitor pricing across ecommerce platforms and alerts on price changes, deals, and stock levels.",
+    "long_description": "Price Monitor continuously scrapes pricing data from competitor product pages and marketplaces. It detects price drops, stock outages, and new product launches, sending alerts via email or webhook. Includes historical price charts and optimal repricing recommendations based on market positioning.",
+    "author": "pricewatch",
+    "repo_url": "https://github.com/pricewatch/price-monitor",
+    "installs": 13400,
+    "success_rate": 0.85,
+    "created_at": "2024-05-05",
+    "updated_at": "2025-08-14",
+    "score_total": 75,
+    "score_detail": {
+      "safety": 70,
+      "executability": 78,
+      "completeness": 76,
+      "maintainability": 74,
+      "cost": 82
+    },
+    "taxonomy": {
+      "industry": ["ecommerce"],
+      "role": ["product", "sales"],
+      "capability": ["scraping", "monitoring"],
+      "use_case": ["reporting", "growth"],
+      "tech_stack": ["browser", "python"],
+      "risk_level": "medium"
+    },
+    "manifest": {
+      "trigger": ["monitor competitor prices", "track price changes", "watch product pricing"],
+      "tools": ["browser", "python"],
+      "parameters": {
+        "product_urls": "Comma-separated product page URLs to monitor",
+        "check_interval": "Monitoring frequency: hourly | daily | weekly"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": false }
+    ],
+    "related_skills": ["product-analyzer", "competitor-spy", "listing-optimizer"],
+    "similar_skills": ["deal-tracker"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Product URLs validated and deduplicated" },
+      { "name": "scraping_reliability", "status": "warn", "message": "Dynamic pricing widgets may not be captured" },
+      { "name": "rate_limiting", "status": "pass", "message": "Request frequency respects platform limits" },
+      { "name": "alert_delivery", "status": "pass", "message": "Alerts delivered within 5 minutes of detection" },
+      { "name": "data_accuracy", "status": "pass", "message": "Price extraction accuracy above 95%" },
+      { "name": "robots_compliance", "status": "warn", "message": "Some platforms prohibit automated price checks" }
+    ]
+  },
+  {
+    "id": "test-generator",
+    "name": "Test Generator",
+    "version": "1.5.0",
+    "description": "Automatically generates unit tests, integration tests, and edge case scenarios from source code analysis.",
+    "long_description": "Test Generator reads your codebase and produces comprehensive test suites covering happy paths, edge cases, and error conditions. It analyzes function signatures, dependencies, and business logic to create meaningful assertions. Supports Python, JavaScript, TypeScript, Go, and Java with framework-specific output.",
+    "author": "testcraft",
+    "repo_url": "https://github.com/testcraft/test-generator",
+    "installs": 25600,
+    "success_rate": 0.86,
+    "created_at": "2024-03-30",
+    "updated_at": "2025-10-30",
+    "score_total": 84,
+    "score_detail": {
+      "safety": 95,
+      "executability": 82,
+      "completeness": 80,
+      "maintainability": 86,
+      "cost": 78
+    },
+    "taxonomy": {
+      "industry": ["saas", "ai"],
+      "role": ["developer"],
+      "capability": ["generation", "analysis"],
+      "use_case": ["reporting"],
+      "tech_stack": ["openai", "python"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["generate tests for", "create test suite", "write unit tests"],
+      "tools": ["openai", "python"],
+      "parameters": {
+        "source_path": "Path to source file or directory to test",
+        "framework": "Test framework: pytest | jest | junit | go_test",
+        "coverage_target": "Target coverage percentage (default: 80)"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true }
+    ],
+    "related_skills": ["code-reviewer", "bug-hunter", "ci-pipeline-builder"],
+    "similar_skills": ["auto-tester"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Source paths validated and accessible" },
+      { "name": "test_quality", "status": "pass", "message": "Generated tests are syntactically valid" },
+      { "name": "assertion_relevance", "status": "pass", "message": "Assertions test meaningful behavior" },
+      { "name": "edge_case_coverage", "status": "warn", "message": "Some complex branching logic may be missed" },
+      { "name": "framework_compatibility", "status": "pass", "message": "Output matches specified framework conventions" },
+      { "name": "execution_test", "status": "pass", "message": "80% of generated tests pass on first run" }
+    ]
+  },
+  {
+    "id": "social-listener",
+    "name": "Social Listener",
+    "version": "1.1.0",
+    "description": "Monitors social media platforms for brand mentions, trending topics, and competitor activity.",
+    "long_description": "Social Listener tracks mentions of your brand, products, and competitors across Twitter/X, Reddit, LinkedIn, and news sites. It surfaces trending conversations, identifies influencers, and alerts on potential PR crises. Includes dashboards for engagement metrics and share-of-voice analysis.",
+    "author": "socialpulse",
+    "repo_url": "https://github.com/socialpulse/social-listener",
+    "installs": 10200,
+    "success_rate": 0.82,
+    "created_at": "2024-07-01",
+    "updated_at": "2025-08-28",
+    "score_total": 74,
+    "score_detail": {
+      "safety": 78,
+      "executability": 72,
+      "completeness": 70,
+      "maintainability": 74,
+      "cost": 80
+    },
+    "taxonomy": {
+      "industry": ["saas", "ecommerce"],
+      "role": ["marketing"],
+      "capability": ["monitoring", "scraping", "analysis"],
+      "use_case": ["content", "growth"],
+      "tech_stack": ["browser", "api", "python"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["monitor social media for", "track brand mentions", "listen for trending topics"],
+      "tools": ["browser", "api", "python"],
+      "parameters": {
+        "keywords": "Comma-separated keywords or brand names to track",
+        "platforms": "Platforms to monitor: twitter | reddit | linkedin | all"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": false }
+    ],
+    "related_skills": ["sentiment-engine", "content-generator", "influencer-finder"],
+    "similar_skills": ["brand-radar"],
+    "dependencies": ["sentiment-engine"],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Keywords validated and normalized" },
+      { "name": "platform_coverage", "status": "warn", "message": "LinkedIn coverage is limited due to API restrictions" },
+      { "name": "real_time_latency", "status": "pass", "message": "Mentions detected within 15 minutes" },
+      { "name": "deduplication", "status": "pass", "message": "Duplicate mentions filtered correctly" },
+      { "name": "alert_accuracy", "status": "pass", "message": "Crisis alerts have low false positive rate" }
+    ]
+  },
+  {
+    "id": "invoice-processor",
+    "name": "Invoice Processor",
+    "version": "1.8.1",
+    "description": "Extracts data from invoices and receipts using OCR and AI, automating accounts payable workflows.",
+    "long_description": "Invoice Processor handles PDF, image, and email invoices by extracting vendor details, line items, amounts, and tax information. It matches invoices against purchase orders, flags discrepancies, and pushes validated data to accounting systems like QuickBooks and Xero. Supports multi-currency and international tax formats.",
+    "author": "fintech_tools",
+    "repo_url": "https://github.com/fintech-tools/invoice-processor",
+    "installs": 17800,
+    "success_rate": 0.92,
+    "created_at": "2024-03-15",
+    "updated_at": "2025-11-08",
+    "score_total": 88,
+    "score_detail": {
+      "safety": 91,
+      "executability": 89,
+      "completeness": 87,
+      "maintainability": 85,
+      "cost": 86
+    },
+    "taxonomy": {
+      "industry": ["finance"],
+      "role": ["finance_role", "admin"],
+      "capability": ["automation", "analysis"],
+      "use_case": ["reporting"],
+      "tech_stack": ["python", "openai", "api"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["process this invoice", "extract invoice data", "automate invoice entry"],
+      "tools": ["python", "openai", "api"],
+      "parameters": {
+        "invoice_source": "Path to invoice file or email inbox folder",
+        "accounting_system": "Target system: quickbooks | xero | sage",
+        "approval_workflow": "Enable approval routing: true | false"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true, "adapter": "finance-claw-sync" }
+    ],
+    "related_skills": ["expense-tracker", "report-generator", "compliance-checker"],
+    "similar_skills": ["receipt-parser"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "ocr_accuracy", "status": "pass", "message": "Field extraction accuracy above 96%" },
+      { "name": "po_matching", "status": "pass", "message": "Purchase order matching works reliably" },
+      { "name": "currency_handling", "status": "pass", "message": "Multi-currency conversion accurate" },
+      { "name": "tax_calculation", "status": "pass", "message": "Tax amounts validated against line items" },
+      { "name": "audit_trail", "status": "pass", "message": "Complete audit log maintained" },
+      { "name": "duplicate_detection", "status": "pass", "message": "Duplicate invoices flagged correctly" }
+    ]
+  },
+  {
+    "id": "workflow-engine",
+    "name": "Workflow Engine",
+    "version": "2.5.0",
+    "description": "Orchestrates multi-step business workflows with conditional logic, approvals, and cross-system integrations.",
+    "long_description": "Workflow Engine enables complex business process automation through a visual or code-based workflow designer. It supports parallel execution, conditional branching, human-in-the-loop approvals, error handling, and retry logic. Connects to 50+ SaaS applications via pre-built connectors.",
+    "author": "flowcore",
+    "repo_url": "https://github.com/flowcore/workflow-engine",
+    "installs": 29300,
+    "success_rate": 0.89,
+    "created_at": "2024-01-20",
+    "updated_at": "2025-12-05",
+    "score_total": 91,
+    "score_detail": {
+      "safety": 90,
+      "executability": 93,
+      "completeness": 92,
+      "maintainability": 90,
+      "cost": 82
+    },
+    "taxonomy": {
+      "industry": ["saas", "finance"],
+      "role": ["ops", "admin", "developer"],
+      "capability": ["workflow", "automation", "integration"],
+      "use_case": ["reporting", "growth"],
+      "tech_stack": ["python", "api"],
+      "risk_level": "medium"
+    },
+    "manifest": {
+      "trigger": ["create a workflow for", "automate this process", "build workflow pipeline"],
+      "tools": ["python", "api"],
+      "parameters": {
+        "workflow_name": "Name for the workflow",
+        "trigger_event": "Event that starts the workflow: webhook | schedule | manual",
+        "steps": "JSON array of workflow step definitions"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true, "adapter": "workflow-claw-orchestrator" }
+    ],
+    "related_skills": ["agent-builder", "data-pipeline-builder", "api-connector"],
+    "similar_skills": ["process-automator"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Workflow definitions schema-validated" },
+      { "name": "execution_reliability", "status": "pass", "message": "99.5% step completion rate" },
+      { "name": "error_handling", "status": "pass", "message": "Failed steps retry with configurable strategy" },
+      { "name": "concurrency_safety", "status": "pass", "message": "Parallel steps execute without race conditions" },
+      { "name": "audit_logging", "status": "pass", "message": "All step executions logged with timestamps" },
+      { "name": "permission_model", "status": "pass", "message": "Role-based access control enforced" },
+      { "name": "timeout_handling", "status": "warn", "message": "Long-running workflows may need manual checkpoint" }
+    ]
+  },
+  {
+    "id": "competitor-spy",
+    "name": "Competitor Spy",
+    "version": "1.0.5",
+    "description": "Monitors competitor websites, pricing, features, and marketing strategies to surface competitive intelligence.",
+    "long_description": "Competitor Spy tracks changes on competitor websites including pricing pages, feature lists, blog posts, and job listings. It identifies strategic shifts, new product launches, and marketing campaign themes. Generates weekly competitive intelligence briefs with actionable insights for product and marketing teams.",
+    "author": "intelops",
+    "repo_url": "https://github.com/intelops/competitor-spy",
+    "installs": 7600,
+    "success_rate": 0.80,
+    "created_at": "2024-08-15",
+    "updated_at": "2025-07-30",
+    "score_total": 72,
+    "score_detail": {
+      "safety": 62,
+      "executability": 75,
+      "completeness": 72,
+      "maintainability": 70,
+      "cost": 86
+    },
+    "taxonomy": {
+      "industry": ["saas", "ecommerce"],
+      "role": ["product", "marketing", "sales"],
+      "capability": ["scraping", "monitoring", "analysis"],
+      "use_case": ["reporting", "growth"],
+      "tech_stack": ["browser", "python"],
+      "risk_level": "medium"
+    },
+    "manifest": {
+      "trigger": ["spy on competitors", "track competitor changes", "monitor competitor website"],
+      "tools": ["browser", "python"],
+      "parameters": {
+        "competitor_urls": "Comma-separated competitor website URLs",
+        "monitor_sections": "Sections to track: pricing | features | blog | jobs | all"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": false }
+    ],
+    "related_skills": ["price-monitor", "product-analyzer", "social-listener"],
+    "similar_skills": ["market-watcher"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "URLs validated and accessible" },
+      { "name": "change_detection", "status": "pass", "message": "Content diffs detected reliably" },
+      { "name": "rate_limiting", "status": "pass", "message": "Polite crawling with configurable delays" },
+      { "name": "robots_compliance", "status": "warn", "message": "May access pages restricted by robots.txt" },
+      { "name": "data_freshness", "status": "pass", "message": "Updates captured within monitoring interval" },
+      { "name": "report_quality", "status": "warn", "message": "AI summaries occasionally miss nuance in feature changes" }
+    ]
+  },
+  {
+    "id": "compliance-checker",
+    "name": "Compliance Checker",
+    "version": "1.6.0",
+    "description": "Audits systems, processes, and documents against regulatory compliance frameworks like GDPR, SOC2, and HIPAA.",
+    "long_description": "Compliance Checker evaluates your infrastructure, data practices, and documentation against major compliance frameworks. It identifies gaps, generates remediation plans, and tracks compliance status over time. Supports automated evidence collection and produces audit-ready reports for external assessors.",
+    "author": "complianceai",
+    "repo_url": "https://github.com/complianceai/compliance-checker",
+    "installs": 8200,
+    "success_rate": 0.88,
+    "created_at": "2024-06-10",
+    "updated_at": "2025-09-12",
+    "score_total": 83,
+    "score_detail": {
+      "safety": 92,
+      "executability": 80,
+      "completeness": 82,
+      "maintainability": 84,
+      "cost": 78
+    },
+    "taxonomy": {
+      "industry": ["finance", "healthcare"],
+      "role": ["legal", "ops", "admin"],
+      "capability": ["analysis", "monitoring"],
+      "use_case": ["reporting"],
+      "tech_stack": ["python", "api"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["check compliance status", "audit against GDPR", "run SOC2 assessment"],
+      "tools": ["python", "api"],
+      "parameters": {
+        "framework": "Compliance framework: gdpr | soc2 | hipaa | pci_dss",
+        "scope": "Audit scope: full | infrastructure | data | policies"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true }
+    ],
+    "related_skills": ["security-scanner", "invoice-processor", "contract-analyzer"],
+    "similar_skills": ["audit-manager"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "framework_coverage", "status": "pass", "message": "All major frameworks fully mapped" },
+      { "name": "evidence_collection", "status": "pass", "message": "Automated evidence gathering works correctly" },
+      { "name": "gap_detection", "status": "pass", "message": "Non-compliant areas accurately identified" },
+      { "name": "report_format", "status": "pass", "message": "Reports meet assessor expectations" },
+      { "name": "update_tracking", "status": "pass", "message": "Regulatory changes tracked and reflected" },
+      { "name": "false_positive_rate", "status": "warn", "message": "Some edge cases flagged unnecessarily" }
+    ]
+  },
+  {
+    "id": "lead-scorer",
+    "name": "Lead Scorer",
+    "version": "1.3.4",
+    "description": "Scores and ranks sales leads based on behavioral signals, firmographic data, and engagement patterns.",
+    "long_description": "Lead Scorer analyzes prospect interactions across your website, emails, and CRM to assign predictive scores indicating purchase likelihood. It considers company size, industry fit, content engagement, and buying signals to prioritize leads for sales outreach. Integrates with Salesforce, HubSpot, and Pipedrive.",
+    "author": "salesrev",
+    "repo_url": "https://github.com/salesrev/lead-scorer",
+    "installs": 14100,
+    "success_rate": 0.86,
+    "created_at": "2024-04-20",
+    "updated_at": "2025-09-05",
+    "score_total": 80,
+    "score_detail": {
+      "safety": 84,
+      "executability": 79,
+      "completeness": 78,
+      "maintainability": 80,
+      "cost": 82
+    },
+    "taxonomy": {
+      "industry": ["saas"],
+      "role": ["sales", "marketing"],
+      "capability": ["analysis", "automation"],
+      "use_case": ["growth", "reporting"],
+      "tech_stack": ["python", "api"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["score my leads", "rank sales prospects", "prioritize leads"],
+      "tools": ["python", "api"],
+      "parameters": {
+        "crm_source": "CRM platform: salesforce | hubspot | pipedrive",
+        "scoring_model": "Model type: default | custom",
+        "threshold": "Minimum score to qualify as hot lead (0-100)"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true }
+    ],
+    "related_skills": ["audience-segmenter", "email-campaign-builder", "conversion-tracker"],
+    "similar_skills": ["prospect-ranker"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "CRM data fields validated" },
+      { "name": "model_accuracy", "status": "pass", "message": "Scoring model AUC above 0.78" },
+      { "name": "data_privacy", "status": "pass", "message": "Prospect data handled per privacy policy" },
+      { "name": "crm_integration", "status": "pass", "message": "Bi-directional sync with CRM platforms" },
+      { "name": "scoring_explainability", "status": "pass", "message": "Score factors visible per lead" },
+      { "name": "refresh_frequency", "status": "warn", "message": "Scores refresh every 6 hours, not real-time" }
+    ]
+  },
+  {
+    "id": "contract-analyzer",
+    "name": "Contract Analyzer",
+    "version": "1.2.0",
+    "description": "Analyzes legal contracts to extract key terms, flag risky clauses, and compare against standard templates.",
+    "long_description": "Contract Analyzer uses AI to parse legal documents, extracting obligations, deadlines, liability caps, and termination conditions. It highlights non-standard or risky clauses, compares terms against your preferred template, and generates summary sheets for quick review. Supports NDA, MSA, SaaS, and employment contracts.",
+    "author": "legaltech_co",
+    "repo_url": "https://github.com/legaltech-co/contract-analyzer",
+    "installs": 6800,
+    "success_rate": 0.84,
+    "created_at": "2024-07-20",
+    "updated_at": "2025-08-18",
+    "score_total": 78,
+    "score_detail": {
+      "safety": 85,
+      "executability": 76,
+      "completeness": 74,
+      "maintainability": 78,
+      "cost": 80
+    },
+    "taxonomy": {
+      "industry": ["finance", "saas"],
+      "role": ["legal"],
+      "capability": ["analysis", "generation"],
+      "use_case": ["reporting"],
+      "tech_stack": ["openai", "python"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["analyze this contract", "review legal agreement", "extract contract terms"],
+      "tools": ["openai", "python"],
+      "parameters": {
+        "contract_file": "Path to the contract document (PDF or DOCX)",
+        "contract_type": "Contract type: nda | msa | saas | employment | other"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true }
+    ],
+    "related_skills": ["compliance-checker", "invoice-processor", "doc-summarizer"],
+    "similar_skills": ["clause-scanner"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Document format and size validated" },
+      { "name": "extraction_accuracy", "status": "pass", "message": "Key terms extracted with 90% accuracy" },
+      { "name": "risk_flagging", "status": "pass", "message": "Non-standard clauses correctly identified" },
+      { "name": "confidentiality", "status": "pass", "message": "Documents processed locally, not sent to third parties" },
+      { "name": "legal_disclaimer", "status": "pass", "message": "Output includes disclaimer about non-legal-advice" },
+      { "name": "template_matching", "status": "warn", "message": "Custom template matching requires manual tuning" }
+    ]
+  },
+  {
+    "id": "api-connector",
+    "name": "API Connector",
+    "version": "2.0.2",
+    "description": "Generates API integration code and manages connections to third-party services with automatic authentication.",
+    "long_description": "API Connector simplifies integrating with external APIs by generating client code, handling OAuth flows, and managing API keys securely. It reads OpenAPI/Swagger specs to auto-generate typed SDKs, includes rate limiting and retry logic, and provides a unified interface across multiple API providers.",
+    "author": "integrationhub",
+    "repo_url": "https://github.com/integrationhub/api-connector",
+    "installs": 23400,
+    "success_rate": 0.90,
+    "created_at": "2024-02-28",
+    "updated_at": "2025-10-25",
+    "score_total": 87,
+    "score_detail": {
+      "safety": 86,
+      "executability": 89,
+      "completeness": 88,
+      "maintainability": 87,
+      "cost": 85
+    },
+    "taxonomy": {
+      "industry": ["saas", "ai"],
+      "role": ["developer"],
+      "capability": ["integration", "automation"],
+      "use_case": ["growth"],
+      "tech_stack": ["python", "api"],
+      "risk_level": "medium"
+    },
+    "manifest": {
+      "trigger": ["connect to this API", "generate API client", "integrate with service"],
+      "tools": ["python", "api"],
+      "parameters": {
+        "api_spec_url": "URL to OpenAPI/Swagger specification",
+        "auth_type": "Authentication type: api_key | oauth2 | basic",
+        "output_language": "SDK language: python | javascript | go"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true, "adapter": "api-claw-gateway" }
+    ],
+    "related_skills": ["workflow-engine", "data-pipeline-builder", "agent-builder"],
+    "similar_skills": ["service-bridge"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "spec_parsing", "status": "pass", "message": "OpenAPI 3.x specs parsed correctly" },
+      { "name": "auth_handling", "status": "pass", "message": "OAuth2 flows implemented securely" },
+      { "name": "code_quality", "status": "pass", "message": "Generated code passes linting" },
+      { "name": "credential_storage", "status": "pass", "message": "API keys stored in secure vault" },
+      { "name": "rate_limiting", "status": "pass", "message": "Respects API rate limits automatically" },
+      { "name": "error_handling", "status": "pass", "message": "HTTP errors handled with retries" }
+    ]
+  },
+  {
+    "id": "course-builder",
+    "name": "Course Builder",
+    "version": "1.4.1",
+    "description": "Creates structured online courses from topic outlines, generating lessons, quizzes, and learning paths.",
+    "long_description": "Course Builder transforms a topic outline into a complete online course with lesson content, interactive quizzes, and progressive learning paths. It generates explanations calibrated to the target audience level, includes practical exercises, and produces content compatible with LMS platforms like Moodle and Teachable.",
+    "author": "eduforge",
+    "repo_url": "https://github.com/eduforge/course-builder",
+    "installs": 9400,
+    "success_rate": 0.87,
+    "created_at": "2024-05-30",
+    "updated_at": "2025-09-22",
+    "score_total": 82,
+    "score_detail": {
+      "safety": 94,
+      "executability": 80,
+      "completeness": 78,
+      "maintainability": 82,
+      "cost": 76
+    },
+    "taxonomy": {
+      "industry": ["education"],
+      "role": ["product", "design"],
+      "capability": ["generation"],
+      "use_case": ["content"],
+      "tech_stack": ["openai", "python"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["build a course about", "create online course", "generate learning content"],
+      "tools": ["openai", "python"],
+      "parameters": {
+        "topic": "Course topic or subject area",
+        "audience_level": "Target level: beginner | intermediate | advanced",
+        "num_modules": "Number of course modules (3-12)"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true }
+    ],
+    "related_skills": ["quiz-generator", "content-generator", "doc-summarizer"],
+    "similar_skills": ["lesson-planner"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Topic and level parameters validated" },
+      { "name": "content_accuracy", "status": "pass", "message": "Generated content fact-checked against sources" },
+      { "name": "pedagogy_check", "status": "pass", "message": "Learning progression follows instructional design principles" },
+      { "name": "quiz_quality", "status": "pass", "message": "Quiz questions are unambiguous and test understanding" },
+      { "name": "lms_compatibility", "status": "warn", "message": "SCORM export may have formatting issues in some LMS" },
+      { "name": "accessibility", "status": "pass", "message": "Content meets educational accessibility standards" }
+    ]
+  },
+  {
+    "id": "patient-intake-automator",
+    "name": "Patient Intake Automator",
+    "version": "1.1.2",
+    "description": "Automates healthcare patient intake forms, insurance verification, and appointment scheduling workflows.",
+    "long_description": "Patient Intake Automator digitizes the patient onboarding process by collecting medical history, verifying insurance eligibility, and scheduling appointments through conversational forms. It integrates with EHR systems and ensures HIPAA-compliant data handling throughout the workflow. Reduces manual intake time by 70%.",
+    "author": "healthflow",
+    "repo_url": "https://github.com/healthflow/patient-intake-automator",
+    "installs": 5400,
+    "success_rate": 0.89,
+    "created_at": "2024-06-15",
+    "updated_at": "2025-10-15",
+    "score_total": 81,
+    "score_detail": {
+      "safety": 88,
+      "executability": 82,
+      "completeness": 78,
+      "maintainability": 76,
+      "cost": 80
+    },
+    "taxonomy": {
+      "industry": ["healthcare"],
+      "role": ["admin", "ops"],
+      "capability": ["automation", "workflow", "integration"],
+      "use_case": ["customer_support"],
+      "tech_stack": ["api", "python", "openai"],
+      "risk_level": "medium"
+    },
+    "manifest": {
+      "trigger": ["automate patient intake", "set up intake forms", "streamline patient onboarding"],
+      "tools": ["api", "python", "openai"],
+      "parameters": {
+        "ehr_system": "EHR integration: epic | cerner | allscripts",
+        "form_template": "Intake form template: general | specialist | pediatric"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true, "adapter": "hipaa-claw-gateway" }
+    ],
+    "related_skills": ["compliance-checker", "chatbot-deployer", "doc-summarizer"],
+    "similar_skills": ["medical-form-filler"],
+    "dependencies": ["compliance-checker"],
+    "evaluation_checks": [
+      { "name": "hipaa_compliance", "status": "pass", "message": "All data handling meets HIPAA requirements" },
+      { "name": "data_encryption", "status": "pass", "message": "PHI encrypted at rest and in transit" },
+      { "name": "ehr_integration", "status": "pass", "message": "EHR data sync works correctly" },
+      { "name": "form_validation", "status": "pass", "message": "Required fields enforced with clear error messages" },
+      { "name": "insurance_verification", "status": "warn", "message": "Some payer APIs have delayed responses" },
+      { "name": "audit_trail", "status": "pass", "message": "Complete audit log of all data access" },
+      { "name": "accessibility", "status": "pass", "message": "Forms meet ADA accessibility requirements" }
+    ]
+  },
+  {
+    "id": "game-economy-balancer",
+    "name": "Game Economy Balancer",
+    "version": "1.0.3",
+    "description": "Simulates and balances in-game economies by modeling resource flows, currency sinks, and player progression.",
+    "long_description": "Game Economy Balancer runs Monte Carlo simulations of your game economy to identify inflation risks, progression bottlenecks, and exploit opportunities. It models player behavior archetypes, tests reward schedules, and recommends tuning parameters to maintain long-term economic health. Outputs visual flow diagrams and balance reports.",
+    "author": "gamedesign_ai",
+    "repo_url": "https://github.com/gamedesign-ai/game-economy-balancer",
+    "installs": 3200,
+    "success_rate": 0.82,
+    "created_at": "2024-09-01",
+    "updated_at": "2025-07-10",
+    "score_total": 73,
+    "score_detail": {
+      "safety": 92,
+      "executability": 70,
+      "completeness": 68,
+      "maintainability": 72,
+      "cost": 78
+    },
+    "taxonomy": {
+      "industry": ["gaming"],
+      "role": ["design", "data"],
+      "capability": ["analysis", "execution"],
+      "use_case": ["reporting"],
+      "tech_stack": ["python"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["balance game economy", "simulate in-game economy", "test reward systems"],
+      "tools": ["python"],
+      "parameters": {
+        "economy_config": "Path to economy configuration JSON",
+        "simulation_runs": "Number of simulation iterations (100-10000)",
+        "player_archetypes": "Player types to simulate: casual | hardcore | whale | all"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": false },
+      { "client": "claw123", "compatible": false }
+    ],
+    "related_skills": ["ab-test-analyzer", "forecast-engine"],
+    "similar_skills": ["economy-simulator"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Economy config schema validated" },
+      { "name": "simulation_accuracy", "status": "pass", "message": "Results converge within acceptable variance" },
+      { "name": "edge_cases", "status": "warn", "message": "Extreme player behaviors may not be fully modeled" },
+      { "name": "performance", "status": "pass", "message": "10k simulations complete in under 60 seconds" },
+      { "name": "output_visualization", "status": "pass", "message": "Flow diagrams render correctly" }
+    ]
+  },
+  {
+    "id": "fraud-detector",
+    "name": "Fraud Detector",
+    "version": "2.1.0",
+    "description": "Detects fraudulent transactions and suspicious account activity using pattern recognition and anomaly detection.",
+    "long_description": "Fraud Detector analyzes transaction streams in real-time to identify fraudulent patterns including unusual amounts, velocity anomalies, geographic impossibilities, and behavioral deviations. It integrates with payment processors and generates fraud risk scores with explainable reasoning for each flagged transaction.",
+    "author": "securefi",
+    "repo_url": "https://github.com/securefi/fraud-detector",
+    "installs": 11800,
+    "success_rate": 0.93,
+    "created_at": "2024-02-05",
+    "updated_at": "2025-11-25",
+    "score_total": 90,
+    "score_detail": {
+      "safety": 88,
+      "executability": 92,
+      "completeness": 90,
+      "maintainability": 89,
+      "cost": 84
+    },
+    "taxonomy": {
+      "industry": ["finance", "ecommerce"],
+      "role": ["finance_role", "ops"],
+      "capability": ["analysis", "monitoring"],
+      "use_case": ["reporting"],
+      "tech_stack": ["python", "api"],
+      "risk_level": "high"
+    },
+    "manifest": {
+      "trigger": ["detect fraud in transactions", "analyze for suspicious activity", "check transaction risk"],
+      "tools": ["python", "api"],
+      "parameters": {
+        "data_source": "Transaction data: csv | api_stream | database",
+        "sensitivity": "Detection sensitivity: low | medium | high",
+        "lookback_period": "Historical window for pattern analysis: 7d | 30d | 90d"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true, "adapter": "fraud-claw-realtime" }
+    ],
+    "related_skills": ["compliance-checker", "security-scanner", "anomaly-detector"],
+    "similar_skills": ["risk-assessor"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "detection_accuracy", "status": "pass", "message": "Precision above 94% on benchmark dataset" },
+      { "name": "false_positive_rate", "status": "pass", "message": "False positive rate below 2%" },
+      { "name": "latency", "status": "pass", "message": "Real-time scoring under 200ms" },
+      { "name": "explainability", "status": "pass", "message": "Fraud reasons provided for each flag" },
+      { "name": "data_privacy", "status": "pass", "message": "PII masked in logs and reports" },
+      { "name": "model_drift", "status": "warn", "message": "Model should be retrained quarterly" },
+      { "name": "regulatory_compliance", "status": "pass", "message": "Meets PSD2 and PCI requirements" }
+    ]
+  },
+  {
+    "id": "quiz-generator",
+    "name": "Quiz Generator",
+    "version": "1.2.4",
+    "description": "Creates educational quizzes, assessments, and practice tests from any topic or source material.",
+    "long_description": "Quiz Generator produces multiple-choice, true/false, and open-ended questions from textbooks, articles, or topic descriptions. It generates answer keys with detailed explanations, adjusts difficulty based on target level, and exports in formats compatible with Google Forms, Quizlet, and learning management systems.",
+    "author": "quizmaster",
+    "repo_url": "https://github.com/quizmaster/quiz-generator",
+    "installs": 15300,
+    "success_rate": 0.91,
+    "created_at": "2024-04-05",
+    "updated_at": "2025-08-30",
+    "score_total": 84,
+    "score_detail": {
+      "safety": 96,
+      "executability": 84,
+      "completeness": 82,
+      "maintainability": 80,
+      "cost": 82
+    },
+    "taxonomy": {
+      "industry": ["education"],
+      "role": ["product", "design"],
+      "capability": ["generation"],
+      "use_case": ["content"],
+      "tech_stack": ["openai", "python"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["generate a quiz about", "create assessment for", "make practice test"],
+      "tools": ["openai", "python"],
+      "parameters": {
+        "source_material": "Topic description or path to source document",
+        "question_count": "Number of questions to generate (5-50)",
+        "difficulty": "Difficulty level: easy | medium | hard"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true }
+    ],
+    "related_skills": ["course-builder", "content-generator", "flashcard-maker"],
+    "similar_skills": ["exam-creator"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Source material and parameters validated" },
+      { "name": "question_quality", "status": "pass", "message": "Questions are unambiguous and well-formed" },
+      { "name": "answer_accuracy", "status": "pass", "message": "Answer keys verified against source material" },
+      { "name": "difficulty_calibration", "status": "pass", "message": "Difficulty levels appropriately differentiated" },
+      { "name": "format_compatibility", "status": "pass", "message": "Exports work in target platforms" },
+      { "name": "bias_check", "status": "pass", "message": "Questions checked for cultural and demographic bias" }
+    ]
+  },
+  {
+    "id": "doc-summarizer",
+    "name": "Doc Summarizer",
+    "version": "1.7.3",
+    "description": "Summarizes long documents, research papers, and reports into concise, structured summaries with key takeaways.",
+    "long_description": "Doc Summarizer processes PDFs, Word documents, and web pages to produce multi-level summaries including executive summaries, section breakdowns, and key point extractions. It preserves important data, citations, and conclusions while reducing content by 80-90%. Supports batch processing for document collections.",
+    "author": "summarize_ai",
+    "repo_url": "https://github.com/summarize-ai/doc-summarizer",
+    "installs": 32100,
+    "success_rate": 0.93,
+    "created_at": "2024-01-25",
+    "updated_at": "2025-11-02",
+    "score_total": 89,
+    "score_detail": {
+      "safety": 95,
+      "executability": 90,
+      "completeness": 88,
+      "maintainability": 86,
+      "cost": 80
+    },
+    "taxonomy": {
+      "industry": ["education", "healthcare", "finance"],
+      "role": ["data", "legal", "admin"],
+      "capability": ["analysis", "generation"],
+      "use_case": ["content", "reporting"],
+      "tech_stack": ["openai", "python"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["summarize this document", "give me key points from", "create executive summary"],
+      "tools": ["openai", "python"],
+      "parameters": {
+        "document_path": "Path or URL to the document to summarize",
+        "summary_length": "Output length: brief | standard | detailed",
+        "focus_areas": "Optional comma-separated topics to emphasize"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true }
+    ],
+    "related_skills": ["contract-analyzer", "report-generator", "content-generator"],
+    "similar_skills": ["abstract-writer"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Document formats and sizes validated" },
+      { "name": "factual_accuracy", "status": "pass", "message": "Summaries verified against source content" },
+      { "name": "key_point_coverage", "status": "pass", "message": "Major points retained in all summary levels" },
+      { "name": "citation_preservation", "status": "pass", "message": "Important citations and references kept" },
+      { "name": "coherence", "status": "pass", "message": "Summaries read as cohesive narratives" },
+      { "name": "large_document_handling", "status": "warn", "message": "Documents over 100 pages processed in chunks" }
+    ]
+  },
+  {
+    "id": "conversion-tracker",
+    "name": "Conversion Tracker",
+    "version": "1.5.1",
+    "description": "Tracks and analyzes conversion funnels, identifying drop-off points and optimization opportunities.",
+    "long_description": "Conversion Tracker monitors user journeys through your conversion funnels, calculating stage-by-stage conversion rates and identifying bottlenecks. It correlates drop-offs with user segments, traffic sources, and page variations to surface actionable optimization hypotheses. Integrates with Google Analytics, Mixpanel, and Amplitude.",
+    "author": "funnelops",
+    "repo_url": "https://github.com/funnelops/conversion-tracker",
+    "installs": 16900,
+    "success_rate": 0.88,
+    "created_at": "2024-05-15",
+    "updated_at": "2025-09-08",
+    "score_total": 82,
+    "score_detail": {
+      "safety": 90,
+      "executability": 82,
+      "completeness": 80,
+      "maintainability": 78,
+      "cost": 84
+    },
+    "taxonomy": {
+      "industry": ["saas", "ecommerce"],
+      "role": ["marketing", "product", "data"],
+      "capability": ["analysis", "monitoring"],
+      "use_case": ["growth", "reporting"],
+      "tech_stack": ["api", "python"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["track conversions", "analyze my funnel", "find funnel drop-offs"],
+      "tools": ["api", "python"],
+      "parameters": {
+        "analytics_platform": "Platform: google_analytics | mixpanel | amplitude",
+        "funnel_definition": "JSON defining funnel stages",
+        "date_range": "Analysis period: 7d | 30d | 90d | custom"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true }
+    ],
+    "related_skills": ["ads-optimizer", "audience-segmenter", "ab-test-analyzer"],
+    "similar_skills": ["funnel-analyzer"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Funnel definitions and date ranges validated" },
+      { "name": "data_accuracy", "status": "pass", "message": "Conversion rates match platform dashboards" },
+      { "name": "segmentation", "status": "pass", "message": "User segments correctly filtered" },
+      { "name": "statistical_significance", "status": "pass", "message": "Insights include confidence intervals" },
+      { "name": "api_integration", "status": "pass", "message": "Platform APIs connected reliably" },
+      { "name": "real_time_updates", "status": "warn", "message": "Data lags behind by 4-6 hours depending on platform" }
+    ]
+  },
+  {
+    "id": "ab-test-analyzer",
+    "name": "A/B Test Analyzer",
+    "version": "1.1.8",
+    "description": "Analyzes A/B test results with statistical rigor, calculating significance, effect sizes, and recommending winners.",
+    "long_description": "A/B Test Analyzer processes experiment data to determine if results are statistically significant using frequentist and Bayesian methods. It calculates confidence intervals, effect sizes, and expected revenue impact. Supports multi-variant tests, segmented analysis, and sequential testing with early stopping rules.",
+    "author": "experiment_lab",
+    "repo_url": "https://github.com/experiment-lab/ab-test-analyzer",
+    "installs": 8800,
+    "success_rate": 0.92,
+    "created_at": "2024-06-28",
+    "updated_at": "2025-08-12",
+    "score_total": 85,
+    "score_detail": {
+      "safety": 96,
+      "executability": 86,
+      "completeness": 82,
+      "maintainability": 84,
+      "cost": 88
+    },
+    "taxonomy": {
+      "industry": ["saas", "ecommerce"],
+      "role": ["data", "product"],
+      "capability": ["analysis"],
+      "use_case": ["reporting", "growth"],
+      "tech_stack": ["python"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["analyze this A/B test", "check experiment results", "is this test significant"],
+      "tools": ["python"],
+      "parameters": {
+        "data_source": "Path to experiment data CSV or API endpoint",
+        "method": "Statistical method: frequentist | bayesian",
+        "confidence_level": "Required confidence: 0.90 | 0.95 | 0.99"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true }
+    ],
+    "related_skills": ["conversion-tracker", "game-economy-balancer", "forecast-engine"],
+    "similar_skills": ["experiment-evaluator"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Data format and sample sizes validated" },
+      { "name": "statistical_correctness", "status": "pass", "message": "Calculations verified against reference implementations" },
+      { "name": "multiple_testing_correction", "status": "pass", "message": "Bonferroni correction applied for multi-variant tests" },
+      { "name": "sample_size_check", "status": "pass", "message": "Warns when sample size is insufficient" },
+      { "name": "visualization", "status": "pass", "message": "Confidence interval plots generated correctly" }
+    ]
+  },
+  {
+    "id": "forecast-engine",
+    "name": "Forecast Engine",
+    "version": "1.3.2",
+    "description": "Generates time-series forecasts for revenue, demand, inventory, and other business metrics.",
+    "long_description": "Forecast Engine applies statistical and ML models to historical time-series data to produce accurate forecasts with prediction intervals. It automatically selects the best model from ARIMA, Prophet, and gradient boosting approaches, handles seasonality, and detects trend changes. Supports multi-step forecasting and scenario planning.",
+    "author": "predictive_co",
+    "repo_url": "https://github.com/predictive-co/forecast-engine",
+    "installs": 10600,
+    "success_rate": 0.85,
+    "created_at": "2024-05-25",
+    "updated_at": "2025-10-02",
+    "score_total": 81,
+    "score_detail": {
+      "safety": 92,
+      "executability": 78,
+      "completeness": 80,
+      "maintainability": 76,
+      "cost": 82
+    },
+    "taxonomy": {
+      "industry": ["finance", "ecommerce"],
+      "role": ["data", "finance_role"],
+      "capability": ["analysis"],
+      "use_case": ["reporting"],
+      "tech_stack": ["python"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["forecast this metric", "predict future values", "generate demand forecast"],
+      "tools": ["python"],
+      "parameters": {
+        "data_source": "Path to historical time-series data CSV",
+        "forecast_horizon": "Number of periods to forecast (1-365)",
+        "frequency": "Data frequency: daily | weekly | monthly"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true }
+    ],
+    "related_skills": ["report-generator", "ab-test-analyzer", "data-pipeline-builder"],
+    "similar_skills": ["trend-predictor"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Time-series data validated for gaps and format" },
+      { "name": "model_selection", "status": "pass", "message": "Auto-selection picks best model by backtest MAPE" },
+      { "name": "seasonality_detection", "status": "pass", "message": "Seasonal patterns correctly identified" },
+      { "name": "prediction_intervals", "status": "pass", "message": "Uncertainty bounds calibrated and reliable" },
+      { "name": "extreme_values", "status": "warn", "message": "Outlier handling may need manual configuration" },
+      { "name": "computation_time", "status": "pass", "message": "Forecasts generated in under 30 seconds" }
+    ]
+  },
+  {
+    "id": "listing-optimizer",
+    "name": "Listing Optimizer",
+    "version": "1.3.0",
+    "description": "Optimizes ecommerce product listings for search visibility, conversion, and compliance across marketplaces.",
+    "long_description": "Listing Optimizer analyzes product titles, descriptions, bullet points, and images against marketplace best practices and SEO requirements. It rewrites content for maximum visibility, ensures compliance with platform guidelines, and benchmarks against top-performing listings in the same category.",
+    "author": "ecom_growth",
+    "repo_url": "https://github.com/ecom-growth/listing-optimizer",
+    "installs": 11900,
+    "success_rate": 0.88,
+    "created_at": "2024-06-05",
+    "updated_at": "2025-09-15",
+    "score_total": 80,
+    "score_detail": {
+      "safety": 90,
+      "executability": 80,
+      "completeness": 76,
+      "maintainability": 78,
+      "cost": 80
+    },
+    "taxonomy": {
+      "industry": ["ecommerce"],
+      "role": ["marketing", "product"],
+      "capability": ["generation", "analysis"],
+      "use_case": ["content", "growth"],
+      "tech_stack": ["openai", "browser", "python"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["optimize this listing", "improve product page", "fix listing issues"],
+      "tools": ["openai", "browser", "python"],
+      "parameters": {
+        "listing_url": "URL of the product listing to optimize",
+        "marketplace": "Platform: amazon | shopify | etsy | ebay"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true }
+    ],
+    "related_skills": ["product-analyzer", "seo-analyzer", "content-generator"],
+    "similar_skills": ["product-page-tuner"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Listing URLs validated and accessible" },
+      { "name": "guideline_compliance", "status": "pass", "message": "Output follows marketplace content policies" },
+      { "name": "keyword_optimization", "status": "pass", "message": "Relevant keywords integrated naturally" },
+      { "name": "readability", "status": "pass", "message": "Optimized copy maintains readability scores" },
+      { "name": "image_analysis", "status": "warn", "message": "Image optimization suggestions are basic" },
+      { "name": "competitive_benchmarking", "status": "pass", "message": "Compared against category top performers" }
+    ]
+  },
+  {
+    "id": "data-scraper-pro",
+    "name": "Data Scraper Pro",
+    "version": "2.4.1",
+    "description": "General-purpose web scraper that extracts structured data from any website with intelligent page parsing.",
+    "long_description": "Data Scraper Pro navigates complex websites, handles pagination, authentication, and dynamic content to extract structured datasets. It uses AI to understand page layouts without requiring CSS selectors, adapts to site changes automatically, and outputs clean data in CSV, JSON, or database formats. Includes proxy rotation and CAPTCHA handling.",
+    "author": "scrapeforce",
+    "repo_url": "https://github.com/scrapeforce/data-scraper-pro",
+    "installs": 37600,
+    "success_rate": 0.84,
+    "created_at": "2024-01-15",
+    "updated_at": "2025-11-18",
+    "score_total": 78,
+    "score_detail": {
+      "safety": 58,
+      "executability": 88,
+      "completeness": 86,
+      "maintainability": 78,
+      "cost": 82
+    },
+    "taxonomy": {
+      "industry": ["saas", "ecommerce"],
+      "role": ["data", "developer"],
+      "capability": ["scraping", "automation"],
+      "use_case": ["reporting"],
+      "tech_stack": ["browser", "python"],
+      "risk_level": "high"
+    },
+    "manifest": {
+      "trigger": ["scrape data from", "extract data from website", "collect web data"],
+      "tools": ["browser", "python"],
+      "parameters": {
+        "target_url": "URL of the website to scrape",
+        "data_fields": "Comma-separated fields to extract",
+        "output_format": "Output format: csv | json | sqlite"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": false },
+      { "client": "claw123", "compatible": true, "adapter": "scraper-claw-sandbox" }
+    ],
+    "related_skills": ["keyword-scraper", "review-scraper", "price-monitor"],
+    "similar_skills": ["web-extractor"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Target URLs validated and scoped" },
+      { "name": "robots_compliance", "status": "fail", "message": "Does not always respect robots.txt restrictions" },
+      { "name": "rate_limiting", "status": "pass", "message": "Configurable delays between requests" },
+      { "name": "data_quality", "status": "pass", "message": "Extracted data cleaned and deduplicated" },
+      { "name": "proxy_management", "status": "pass", "message": "Proxy rotation prevents IP blocking" },
+      { "name": "legal_notice", "status": "warn", "message": "Users must ensure scraping complies with target site ToS" },
+      { "name": "error_handling", "status": "pass", "message": "Handles CAPTCHAs, blocks, and timeouts" }
+    ]
+  },
+  {
+    "id": "eval-harness",
+    "name": "Eval Harness",
+    "version": "1.6.2",
+    "description": "Evaluates AI model outputs against custom benchmarks, scoring accuracy, safety, and quality metrics.",
+    "long_description": "Eval Harness provides a framework for systematically evaluating LLM and AI agent outputs. It supports custom evaluation criteria, reference-based and reference-free scoring, and human preference alignment. Tracks evaluation results over time to detect performance regressions and model drift.",
+    "author": "evalops",
+    "repo_url": "https://github.com/evalops/eval-harness",
+    "installs": 13700,
+    "success_rate": 0.90,
+    "created_at": "2024-04-12",
+    "updated_at": "2025-10-20",
+    "score_total": 86,
+    "score_detail": {
+      "safety": 94,
+      "executability": 84,
+      "completeness": 86,
+      "maintainability": 88,
+      "cost": 76
+    },
+    "taxonomy": {
+      "industry": ["ai"],
+      "role": ["developer", "data"],
+      "capability": ["analysis", "execution"],
+      "use_case": ["reporting"],
+      "tech_stack": ["openai", "python"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["evaluate model outputs", "run eval suite", "benchmark AI performance"],
+      "tools": ["openai", "python"],
+      "parameters": {
+        "eval_dataset": "Path to evaluation dataset",
+        "metrics": "Comma-separated metrics: accuracy | safety | fluency | relevance",
+        "model_endpoint": "API endpoint of the model to evaluate"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true }
+    ],
+    "related_skills": ["prompt-optimizer", "agent-builder", "test-generator"],
+    "similar_skills": ["model-benchmark"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "dataset_validation", "status": "pass", "message": "Eval datasets validated for format and completeness" },
+      { "name": "metric_correctness", "status": "pass", "message": "Metrics computed correctly against baselines" },
+      { "name": "reproducibility", "status": "pass", "message": "Results reproducible with fixed seeds" },
+      { "name": "statistical_robustness", "status": "pass", "message": "Confidence intervals provided" },
+      { "name": "cost_tracking", "status": "pass", "message": "API costs tracked per evaluation run" },
+      { "name": "drift_detection", "status": "warn", "message": "Alerting on score regressions requires threshold tuning" }
+    ]
+  },
+  {
+    "id": "site-health-checker",
+    "name": "Site Health Checker",
+    "version": "1.2.5",
+    "description": "Monitors website uptime, performance metrics, and technical health with automated alerting.",
+    "long_description": "Site Health Checker continuously monitors your websites for uptime, response times, SSL certificate validity, and Core Web Vitals compliance. It runs synthetic browser tests from multiple geographic regions, detects broken links and missing resources, and sends instant alerts via Slack, email, or PagerDuty when issues arise.",
+    "author": "uptimeops",
+    "repo_url": "https://github.com/uptimeops/site-health-checker",
+    "installs": 20100,
+    "success_rate": 0.94,
+    "created_at": "2024-03-12",
+    "updated_at": "2025-10-28",
+    "score_total": 87,
+    "score_detail": {
+      "safety": 96,
+      "executability": 88,
+      "completeness": 84,
+      "maintainability": 86,
+      "cost": 90
+    },
+    "taxonomy": {
+      "industry": ["saas"],
+      "role": ["developer", "ops"],
+      "capability": ["monitoring", "analysis"],
+      "use_case": ["reporting"],
+      "tech_stack": ["browser", "python", "api"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["check site health", "monitor website uptime", "test page speed"],
+      "tools": ["browser", "python", "api"],
+      "parameters": {
+        "urls": "Comma-separated URLs to monitor",
+        "check_interval": "Monitoring frequency: 1min | 5min | 15min | 60min"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true }
+    ],
+    "related_skills": ["seo-analyzer", "security-scanner", "ci-pipeline-builder"],
+    "similar_skills": ["uptime-monitor"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "URLs validated and resolvable" },
+      { "name": "monitoring_reliability", "status": "pass", "message": "99.9% check completion rate" },
+      { "name": "alert_delivery", "status": "pass", "message": "Alerts delivered within 60 seconds of detection" },
+      { "name": "false_alarm_rate", "status": "pass", "message": "Confirmation checks reduce false alarms" },
+      { "name": "performance_metrics", "status": "pass", "message": "Core Web Vitals measured accurately" },
+      { "name": "ssl_monitoring", "status": "pass", "message": "Certificate expiry tracked with 30-day warnings" }
+    ]
+  },
+  {
+    "id": "ci-pipeline-builder",
+    "name": "CI Pipeline Builder",
+    "version": "1.1.0",
+    "description": "Generates CI/CD pipeline configurations for GitHub Actions, GitLab CI, and Jenkins from project analysis.",
+    "long_description": "CI Pipeline Builder analyzes your project structure, dependencies, and test setup to generate optimized CI/CD pipeline configurations. It creates build, test, lint, and deployment stages with caching strategies, parallel job execution, and environment-specific configurations. Supports monorepo setups and multi-platform builds.",
+    "author": "cicd_tools",
+    "repo_url": "https://github.com/cicd-tools/ci-pipeline-builder",
+    "installs": 14800,
+    "success_rate": 0.87,
+    "created_at": "2024-05-08",
+    "updated_at": "2025-09-20",
+    "score_total": 83,
+    "score_detail": {
+      "safety": 92,
+      "executability": 82,
+      "completeness": 80,
+      "maintainability": 84,
+      "cost": 88
+    },
+    "taxonomy": {
+      "industry": ["saas"],
+      "role": ["developer", "ops"],
+      "capability": ["generation", "automation"],
+      "use_case": ["reporting"],
+      "tech_stack": ["python", "api"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["create CI pipeline", "generate GitHub Actions workflow", "set up CI/CD"],
+      "tools": ["python", "api"],
+      "parameters": {
+        "project_path": "Path to the project root directory",
+        "platform": "CI platform: github_actions | gitlab_ci | jenkins",
+        "deployment_target": "Deploy target: aws | gcp | heroku | vercel | none"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true }
+    ],
+    "related_skills": ["code-reviewer", "test-generator", "site-health-checker"],
+    "similar_skills": ["devops-scaffolder"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Project structure analyzed correctly" },
+      { "name": "config_validity", "status": "pass", "message": "Generated YAML configs pass schema validation" },
+      { "name": "caching_strategy", "status": "pass", "message": "Dependency caching configured for performance" },
+      { "name": "security_practices", "status": "pass", "message": "Secrets managed via platform vault" },
+      { "name": "parallel_optimization", "status": "pass", "message": "Jobs parallelized where possible" },
+      { "name": "monorepo_support", "status": "warn", "message": "Large monorepos may need manual path filtering" }
+    ]
+  },
+  {
+    "id": "anomaly-detector",
+    "name": "Anomaly Detector",
+    "version": "1.4.0",
+    "description": "Detects anomalies in time-series metrics, logs, and event streams using statistical and ML methods.",
+    "long_description": "Anomaly Detector monitors streams of numerical data and log events to identify unusual patterns that may indicate system failures, security breaches, or business-critical changes. It uses isolation forests, autoencoders, and statistical methods adapted to each data profile. Alerts include anomaly explanations and suggested investigation steps.",
+    "author": "observeai",
+    "repo_url": "https://github.com/observeai/anomaly-detector",
+    "installs": 12400,
+    "success_rate": 0.86,
+    "created_at": "2024-04-25",
+    "updated_at": "2025-10-10",
+    "score_total": 82,
+    "score_detail": {
+      "safety": 90,
+      "executability": 80,
+      "completeness": 82,
+      "maintainability": 78,
+      "cost": 84
+    },
+    "taxonomy": {
+      "industry": ["saas", "finance"],
+      "role": ["ops", "data", "developer"],
+      "capability": ["monitoring", "analysis"],
+      "use_case": ["reporting"],
+      "tech_stack": ["python"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["detect anomalies in", "find unusual patterns", "monitor for anomalies"],
+      "tools": ["python"],
+      "parameters": {
+        "data_source": "Data input: csv | api_stream | prometheus",
+        "sensitivity": "Detection sensitivity: low | medium | high"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true }
+    ],
+    "related_skills": ["fraud-detector", "site-health-checker", "forecast-engine"],
+    "similar_skills": ["outlier-spotter"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Data formats and schemas validated" },
+      { "name": "detection_accuracy", "status": "pass", "message": "F1 score above 0.85 on benchmark data" },
+      { "name": "false_positive_rate", "status": "pass", "message": "Alert fatigue minimized through tuning" },
+      { "name": "latency", "status": "pass", "message": "Streaming detection under 5 second lag" },
+      { "name": "explainability", "status": "pass", "message": "Root cause hypotheses provided" },
+      { "name": "model_adaptation", "status": "warn", "message": "New patterns may take 7 days to learn" }
+    ]
+  },
+  {
+    "id": "meeting-summarizer",
+    "name": "Meeting Summarizer",
+    "version": "1.0.6",
+    "description": "Transcribes and summarizes meetings, extracting action items, decisions, and key discussion points.",
+    "long_description": "Meeting Summarizer processes meeting recordings or live audio to produce structured summaries including attendee contributions, decisions made, action items with owners, and follow-up deadlines. It identifies topics discussed, sentiment shifts, and unresolved questions. Exports to Notion, Confluence, and email.",
+    "author": "meetwise",
+    "repo_url": "https://github.com/meetwise/meeting-summarizer",
+    "installs": 24700,
+    "success_rate": 0.88,
+    "created_at": "2024-03-25",
+    "updated_at": "2025-11-05",
+    "score_total": 83,
+    "score_detail": {
+      "safety": 86,
+      "executability": 84,
+      "completeness": 80,
+      "maintainability": 82,
+      "cost": 76
+    },
+    "taxonomy": {
+      "industry": ["saas"],
+      "role": ["admin", "product", "ops"],
+      "capability": ["generation", "analysis"],
+      "use_case": ["content", "reporting"],
+      "tech_stack": ["openai", "python", "api"],
+      "risk_level": "medium"
+    },
+    "manifest": {
+      "trigger": ["summarize this meeting", "extract action items from meeting", "create meeting notes"],
+      "tools": ["openai", "python", "api"],
+      "parameters": {
+        "audio_source": "Path to meeting recording or transcript",
+        "output_format": "Format: notion | confluence | markdown | email",
+        "focus": "Focus area: action_items | decisions | full_summary"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true }
+    ],
+    "related_skills": ["doc-summarizer", "workflow-engine", "content-generator"],
+    "similar_skills": ["note-taker"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "transcription_accuracy", "status": "pass", "message": "Word error rate below 8% for English" },
+      { "name": "action_item_extraction", "status": "pass", "message": "Action items identified with 90% recall" },
+      { "name": "speaker_attribution", "status": "pass", "message": "Speaker identification works for 2-8 participants" },
+      { "name": "data_privacy", "status": "warn", "message": "Meeting content processed through external API" },
+      { "name": "output_quality", "status": "pass", "message": "Summaries reviewed as accurate by test users" },
+      { "name": "long_meeting_handling", "status": "warn", "message": "Meetings over 2 hours processed in segments" }
+    ]
+  },
+  {
+    "id": "image-asset-generator",
+    "name": "Image Asset Generator",
+    "version": "1.3.1",
+    "description": "Generates marketing images, social media graphics, and product mockups using AI image generation.",
+    "long_description": "Image Asset Generator creates professional marketing visuals from text descriptions including social media posts, ad creatives, product mockups, and banner images. It maintains brand consistency through style presets and color palette enforcement. Outputs in multiple sizes optimized for different platforms and formats.",
+    "author": "visualcraft",
+    "repo_url": "https://github.com/visualcraft/image-asset-generator",
+    "installs": 18300,
+    "success_rate": 0.83,
+    "created_at": "2024-05-18",
+    "updated_at": "2025-10-12",
+    "score_total": 77,
+    "score_detail": {
+      "safety": 74,
+      "executability": 78,
+      "completeness": 76,
+      "maintainability": 76,
+      "cost": 72
+    },
+    "taxonomy": {
+      "industry": ["ecommerce", "saas"],
+      "role": ["design", "marketing"],
+      "capability": ["generation"],
+      "use_case": ["content", "ads"],
+      "tech_stack": ["openai", "python"],
+      "risk_level": "medium"
+    },
+    "manifest": {
+      "trigger": ["generate marketing image", "create social media graphic", "design ad creative"],
+      "tools": ["openai", "python"],
+      "parameters": {
+        "description": "Text description of the desired image",
+        "dimensions": "Image size: 1080x1080 | 1200x628 | 1080x1920 | custom",
+        "style": "Visual style: photorealistic | illustration | minimal | bold"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": false }
+    ],
+    "related_skills": ["content-generator", "listing-optimizer", "brand-voice-tuner"],
+    "similar_skills": ["creative-designer"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Descriptions validated for safety and length" },
+      { "name": "content_safety", "status": "pass", "message": "Generated images screened for inappropriate content" },
+      { "name": "brand_compliance", "status": "pass", "message": "Brand colors and styles maintained" },
+      { "name": "resolution_quality", "status": "pass", "message": "Output meets minimum resolution requirements" },
+      { "name": "copyright_check", "status": "warn", "message": "Users advised to verify generated content originality" },
+      { "name": "cost_per_image", "status": "warn", "message": "High-resolution images cost $0.08-0.12 each" }
+    ]
+  },
+  {
+    "id": "expense-tracker",
+    "name": "Expense Tracker",
+    "version": "1.5.4",
+    "description": "Automates expense categorization, policy compliance checking, and reimbursement workflows.",
+    "long_description": "Expense Tracker processes receipts and credit card transactions to automatically categorize expenses, check against company policies, and route for approval. It detects duplicate submissions, flags out-of-policy spending, and generates monthly expense reports. Integrates with major accounting platforms for seamless reconciliation.",
+    "author": "expenseai",
+    "repo_url": "https://github.com/expenseai/expense-tracker",
+    "installs": 7200,
+    "success_rate": 0.91,
+    "created_at": "2024-07-08",
+    "updated_at": "2025-08-25",
+    "score_total": 79,
+    "score_detail": {
+      "safety": 88,
+      "executability": 78,
+      "completeness": 76,
+      "maintainability": 80,
+      "cost": 84
+    },
+    "taxonomy": {
+      "industry": ["finance"],
+      "role": ["finance_role", "admin", "hr"],
+      "capability": ["automation", "analysis"],
+      "use_case": ["reporting"],
+      "tech_stack": ["python", "openai", "api"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["process expenses", "categorize transactions", "check expense policy"],
+      "tools": ["python", "openai", "api"],
+      "parameters": {
+        "data_source": "Transaction source: csv | bank_api | receipt_photos",
+        "policy_file": "Path to expense policy document",
+        "approval_workflow": "Enable routing for approval: true | false"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true }
+    ],
+    "related_skills": ["invoice-processor", "report-generator", "compliance-checker"],
+    "similar_skills": ["spend-analyzer"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "categorization_accuracy", "status": "pass", "message": "Expense categories assigned with 94% accuracy" },
+      { "name": "policy_matching", "status": "pass", "message": "Policy violations detected reliably" },
+      { "name": "duplicate_detection", "status": "pass", "message": "Duplicate submissions flagged correctly" },
+      { "name": "receipt_parsing", "status": "pass", "message": "OCR extracts amounts and vendors accurately" },
+      { "name": "audit_trail", "status": "pass", "message": "Complete audit log maintained" },
+      { "name": "multi_currency", "status": "warn", "message": "Exchange rate updates may lag by 24 hours" }
+    ]
+  },
+  {
+    "id": "health-data-analyzer",
+    "name": "Health Data Analyzer",
+    "version": "1.0.9",
+    "description": "Analyzes clinical trial data, patient records, and health metrics for research insights and trend detection.",
+    "long_description": "Health Data Analyzer processes structured and unstructured medical data to surface patterns, correlations, and anomalies in patient populations. It supports cohort analysis, outcome tracking, and adverse event detection while maintaining strict HIPAA compliance. Generates visualizations and statistical summaries for research teams.",
+    "author": "medanalytics",
+    "repo_url": "https://github.com/medanalytics/health-data-analyzer",
+    "installs": 4100,
+    "success_rate": 0.87,
+    "created_at": "2024-08-20",
+    "updated_at": "2025-07-28",
+    "score_total": 76,
+    "score_detail": {
+      "safety": 82,
+      "executability": 74,
+      "completeness": 72,
+      "maintainability": 76,
+      "cost": 80
+    },
+    "taxonomy": {
+      "industry": ["healthcare"],
+      "role": ["data", "admin"],
+      "capability": ["analysis"],
+      "use_case": ["reporting"],
+      "tech_stack": ["python"],
+      "risk_level": "high"
+    },
+    "manifest": {
+      "trigger": ["analyze health data", "run cohort analysis", "detect clinical trends"],
+      "tools": ["python"],
+      "parameters": {
+        "dataset_path": "Path to the health dataset (CSV or FHIR bundle)",
+        "analysis_type": "Analysis: cohort | outcome | adverse_event | trend"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": false },
+      { "client": "claw123", "compatible": true, "adapter": "hipaa-claw-gateway" }
+    ],
+    "related_skills": ["patient-intake-automator", "compliance-checker", "doc-summarizer"],
+    "similar_skills": ["clinical-insight-engine"],
+    "dependencies": ["compliance-checker"],
+    "evaluation_checks": [
+      { "name": "hipaa_compliance", "status": "pass", "message": "All data processed in HIPAA-compliant environment" },
+      { "name": "data_anonymization", "status": "pass", "message": "PHI de-identified before analysis" },
+      { "name": "statistical_validity", "status": "pass", "message": "Analysis methods validated by biostatisticians" },
+      { "name": "audit_trail", "status": "pass", "message": "Data access logged for compliance" },
+      { "name": "data_quality", "status": "warn", "message": "Missing values may affect cohort completeness" },
+      { "name": "output_review", "status": "pass", "message": "Results flagged for clinical review before distribution" },
+      { "name": "irb_notice", "status": "pass", "message": "IRB approval check required before patient data analysis" }
+    ]
+  },
+  {
+    "id": "npc-dialogue-writer",
+    "name": "NPC Dialogue Writer",
+    "version": "1.2.0",
+    "description": "Generates dynamic NPC dialogue trees, quest text, and in-game lore for video game development.",
+    "long_description": "NPC Dialogue Writer creates branching conversation trees for game characters with personality-consistent dialogue, quest introductions, and world-building lore. It generates multiple response options, tracks narrative state, and ensures tone consistency across thousands of lines. Exports in formats compatible with Unity, Unreal, and Ink.",
+    "author": "narrative_ai",
+    "repo_url": "https://github.com/narrative-ai/npc-dialogue-writer",
+    "installs": 6500,
+    "success_rate": 0.85,
+    "created_at": "2024-07-05",
+    "updated_at": "2025-08-08",
+    "score_total": 75,
+    "score_detail": {
+      "safety": 90,
+      "executability": 72,
+      "completeness": 70,
+      "maintainability": 74,
+      "cost": 76
+    },
+    "taxonomy": {
+      "industry": ["gaming"],
+      "role": ["design"],
+      "capability": ["generation"],
+      "use_case": ["content"],
+      "tech_stack": ["openai", "python"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["write NPC dialogue for", "generate game dialogue", "create quest text"],
+      "tools": ["openai", "python"],
+      "parameters": {
+        "character_profile": "JSON describing the NPC personality and background",
+        "context": "Scene or quest context for the dialogue",
+        "branches": "Number of dialogue branches (2-5)"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": false }
+    ],
+    "related_skills": ["game-economy-balancer", "content-generator", "prompt-optimizer"],
+    "similar_skills": ["story-weaver"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "character_consistency", "status": "pass", "message": "Dialogue maintains character voice across branches" },
+      { "name": "narrative_coherence", "status": "pass", "message": "Story logic holds across all paths" },
+      { "name": "format_compatibility", "status": "pass", "message": "Exports work in Unity and Unreal" },
+      { "name": "content_safety", "status": "pass", "message": "Content appropriate for target rating" },
+      { "name": "localization_readiness", "status": "warn", "message": "String IDs generated but localization workflow is manual" }
+    ]
+  },
+  {
+    "id": "smart-scheduler",
+    "name": "Smart Scheduler",
+    "version": "1.3.5",
+    "description": "Intelligently schedules meetings, tasks, and resources by analyzing calendars, priorities, and constraints.",
+    "long_description": "Smart Scheduler optimizes scheduling by finding optimal time slots considering participant availability, timezone differences, meeting room resources, and priority weights. It handles recurring events, buffer times, and focus time blocks. Integrates with Google Calendar, Outlook, and Calendly for automated booking.",
+    "author": "scheduleiq",
+    "repo_url": "https://github.com/scheduleiq/smart-scheduler",
+    "installs": 19200,
+    "success_rate": 0.90,
+    "created_at": "2024-04-02",
+    "updated_at": "2025-10-15",
+    "score_total": 84,
+    "score_detail": {
+      "safety": 92,
+      "executability": 84,
+      "completeness": 82,
+      "maintainability": 82,
+      "cost": 86
+    },
+    "taxonomy": {
+      "industry": ["saas"],
+      "role": ["admin", "hr", "ops"],
+      "capability": ["automation", "workflow"],
+      "use_case": ["recruiting"],
+      "tech_stack": ["api", "python"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["schedule a meeting with", "find available time slots", "optimize my calendar"],
+      "tools": ["api", "python"],
+      "parameters": {
+        "participants": "Comma-separated email addresses of participants",
+        "duration": "Meeting duration in minutes",
+        "priority": "Scheduling priority: urgent | normal | flexible"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true }
+    ],
+    "related_skills": ["meeting-summarizer", "workflow-engine", "resume-screener"],
+    "similar_skills": ["calendar-optimizer"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Participant emails and constraints validated" },
+      { "name": "calendar_integration", "status": "pass", "message": "Google Calendar and Outlook APIs connected" },
+      { "name": "timezone_handling", "status": "pass", "message": "Cross-timezone scheduling works correctly" },
+      { "name": "conflict_detection", "status": "pass", "message": "Double-booking prevention is reliable" },
+      { "name": "privacy", "status": "pass", "message": "Only free/busy data accessed, not event details" },
+      { "name": "edge_cases", "status": "warn", "message": "Very large groups (20+) may require manual override" }
+    ]
+  },
+  {
+    "id": "brand-voice-tuner",
+    "name": "Brand Voice Tuner",
+    "version": "1.0.2",
+    "description": "Analyzes existing brand content to create a voice profile and ensures all AI-generated content matches it.",
+    "long_description": "Brand Voice Tuner ingests your existing marketing materials, website copy, and social media posts to build a comprehensive brand voice model. It captures tone, vocabulary preferences, sentence structure patterns, and messaging pillars. The resulting profile can be used by other content generation skills to maintain brand consistency.",
+    "author": "brandai",
+    "repo_url": "https://github.com/brandai/brand-voice-tuner",
+    "installs": 5800,
+    "success_rate": 0.86,
+    "created_at": "2024-08-10",
+    "updated_at": "2025-07-20",
+    "score_total": 74,
+    "score_detail": {
+      "safety": 92,
+      "executability": 72,
+      "completeness": 68,
+      "maintainability": 74,
+      "cost": 78
+    },
+    "taxonomy": {
+      "industry": ["saas", "ecommerce"],
+      "role": ["marketing", "design"],
+      "capability": ["analysis", "generation"],
+      "use_case": ["content"],
+      "tech_stack": ["openai", "python"],
+      "risk_level": "safe"
+    },
+    "manifest": {
+      "trigger": ["create brand voice profile", "analyze our brand voice", "tune content to brand"],
+      "tools": ["openai", "python"],
+      "parameters": {
+        "content_samples": "Path to folder with brand content samples",
+        "profile_name": "Name for the brand voice profile"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true }
+    ],
+    "related_skills": ["content-generator", "image-asset-generator", "email-campaign-builder"],
+    "similar_skills": ["tone-analyzer"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "input_validation", "status": "pass", "message": "Content samples parsed and validated" },
+      { "name": "voice_extraction", "status": "pass", "message": "Tone and style attributes extracted correctly" },
+      { "name": "consistency_score", "status": "pass", "message": "Generated content matches voice profile above 85%" },
+      { "name": "profile_portability", "status": "pass", "message": "Profiles exportable in standard JSON format" },
+      { "name": "sample_size", "status": "warn", "message": "Profiles with fewer than 10 samples may be less accurate" }
+    ]
+  },
+  {
+    "id": "webhook-automator",
+    "name": "Webhook Automator",
+    "version": "1.8.0",
+    "description": "Creates and manages webhook-based integrations with automatic payload transformation and error handling.",
+    "long_description": "Webhook Automator simplifies event-driven integrations by providing a managed webhook infrastructure. It receives webhooks from any source, transforms payloads using configurable mapping rules, and forwards processed data to downstream systems. Includes signature verification, retry queues, and detailed delivery logs for debugging.",
+    "author": "hookmaster",
+    "repo_url": "https://github.com/hookmaster/webhook-automator",
+    "installs": 16500,
+    "success_rate": 0.92,
+    "created_at": "2024-02-18",
+    "updated_at": "2025-11-10",
+    "score_total": 85,
+    "score_detail": {
+      "safety": 88,
+      "executability": 86,
+      "completeness": 84,
+      "maintainability": 84,
+      "cost": 86
+    },
+    "taxonomy": {
+      "industry": ["saas"],
+      "role": ["developer", "ops"],
+      "capability": ["integration", "automation"],
+      "use_case": ["growth"],
+      "tech_stack": ["python", "api"],
+      "risk_level": "medium"
+    },
+    "manifest": {
+      "trigger": ["set up webhook integration", "create webhook endpoint", "automate webhook processing"],
+      "tools": ["python", "api"],
+      "parameters": {
+        "source_service": "Service sending webhooks (e.g., stripe, github, shopify)",
+        "destination": "Where to forward processed data: api_url | database | queue",
+        "transform_rules": "JSON mapping rules for payload transformation"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": true },
+      { "client": "claw123", "compatible": true, "adapter": "hook-claw-relay" }
+    ],
+    "related_skills": ["api-connector", "workflow-engine", "data-pipeline-builder"],
+    "similar_skills": ["event-bridge"],
+    "dependencies": [],
+    "evaluation_checks": [
+      { "name": "signature_verification", "status": "pass", "message": "HMAC signature validation implemented" },
+      { "name": "payload_transformation", "status": "pass", "message": "Mapping rules applied correctly" },
+      { "name": "retry_logic", "status": "pass", "message": "Failed deliveries retried with backoff" },
+      { "name": "delivery_logging", "status": "pass", "message": "Complete request/response logs available" },
+      { "name": "security", "status": "pass", "message": "Endpoints secured with authentication" },
+      { "name": "throughput", "status": "pass", "message": "Handles 1000+ webhooks per minute" }
+    ]
+  },
+  {
+    "id": "penetration-tester",
+    "name": "Penetration Tester",
+    "version": "1.0.1",
+    "description": "Conducts automated penetration tests on web applications with controlled exploitation and detailed reporting.",
+    "long_description": "Penetration Tester goes beyond vulnerability scanning by attempting controlled exploitation of discovered weaknesses. It chains vulnerabilities to demonstrate real attack paths, measures potential business impact, and produces executive and technical reports. Requires explicit authorization and runs in a sandboxed environment with strict scope controls.",
+    "author": "redsquad",
+    "repo_url": "https://github.com/redsquad/penetration-tester",
+    "installs": 3800,
+    "success_rate": 0.79,
+    "created_at": "2024-09-15",
+    "updated_at": "2025-07-05",
+    "score_total": 68,
+    "score_detail": {
+      "safety": 55,
+      "executability": 72,
+      "completeness": 70,
+      "maintainability": 68,
+      "cost": 80
+    },
+    "taxonomy": {
+      "industry": ["finance", "saas"],
+      "role": ["developer", "ops"],
+      "capability": ["execution", "analysis"],
+      "use_case": ["reporting"],
+      "tech_stack": ["python", "browser", "api"],
+      "risk_level": "high"
+    },
+    "manifest": {
+      "trigger": ["run pen test on", "penetration test this app", "attempt controlled exploitation"],
+      "tools": ["python", "browser", "api"],
+      "parameters": {
+        "target_url": "URL of the application to test (requires authorization proof)",
+        "scope": "Test scope: web_app | api | full_stack",
+        "authorization_token": "Signed authorization token from asset owner"
+      }
+    },
+    "client_support": [
+      { "client": "cli", "compatible": true },
+      { "client": "web", "compatible": false },
+      { "client": "claw123", "compatible": false }
+    ],
+    "related_skills": ["security-scanner", "bug-hunter", "compliance-checker"],
+    "similar_skills": ["attack-simulator"],
+    "dependencies": ["security-scanner"],
+    "evaluation_checks": [
+      { "name": "authorization_verification", "status": "pass", "message": "Tests only run with valid authorization token" },
+      { "name": "scope_enforcement", "status": "pass", "message": "Exploitation strictly limited to defined scope" },
+      { "name": "sandbox_isolation", "status": "pass", "message": "All exploitation runs in isolated environment" },
+      { "name": "non_destructive_mode", "status": "warn", "message": "Some exploits may cause temporary service disruption" },
+      { "name": "evidence_collection", "status": "pass", "message": "Screenshots and logs captured for each finding" },
+      { "name": "cleanup", "status": "pass", "message": "Test artifacts cleaned up after completion" },
+      { "name": "legal_disclaimer", "status": "fail", "message": "Legal review recommended before use in production environments" }
+    ]
+  }
+]

@@ -1,0 +1,77 @@
+{
+  "nav": {
+    "skills": "技能",
+    "packages": "技能包",
+    "search_placeholder": "搜索技能..."
+  },
+  "home": {
+    "title": "技能市场",
+    "subtitle": "按分类发现 AI 智能体技能",
+    "no_skills": "该维度下暂无技能。"
+  },
+  "list": {
+    "skills_suffix": "技能",
+    "all_skills": "全部技能",
+    "skills_found": "共 {count} 个技能",
+    "no_match": "没有匹配的技能。",
+    "clear_filters": "清除筛选",
+    "sort": "排序",
+    "view_all": "查看全部 {count} 个",
+    "risk_level": "风险等级"
+  },
+  "detail": {
+    "installs": "安装量",
+    "success_rate": "成功率",
+    "by": "作者",
+    "install": "安装",
+    "run_demo": "运行演示",
+    "evaluate": "评测",
+    "eval_scores": "评测分数",
+    "client_support": "客户端支持",
+    "manifest": "清单",
+    "triggers": "触发指令",
+    "tools": "工具",
+    "parameters": "参数",
+    "metadata": "元数据",
+    "related": "相关技能",
+    "similar": "类似技能",
+    "dependencies": "依赖项"
+  },
+  "evaluate_page": {
+    "title": "技能评测",
+    "score_breakdown": "评分明细",
+    "check_results": "检查结果",
+    "back": "返回技能",
+    "eval_checks": "评测检查",
+    "overall_score": "综合评分"
+  },
+  "packages_page": {
+    "title": "技能包",
+    "subtitle": "开箱即用的技能组合方案",
+    "skills_count": "{count} 个技能",
+    "install_all": "全部安装",
+    "workflow": "工作流",
+    "included_skills": "包含技能",
+    "view_details": "查看详情"
+  },
+  "demo_modal": {
+    "title": "演示：{name}",
+    "running": "正在运行 {name}...",
+    "success": "技能执行成功",
+    "output": "输出：演示完成。结果已保存至 ./output/",
+    "disclaimer": "这是模拟的演示输出。在生产环境中，技能将在沙箱中执行并实时显示结果。"
+  },
+  "copy": {
+    "copied": "已复制！"
+  },
+  "not_found": {
+    "title": "404",
+    "message": "页面未找到",
+    "back": "返回技能市场"
+  },
+  "status": {
+    "pass": "通过",
+    "warn": "警告",
+    "fail": "失败"
+  }
+}
